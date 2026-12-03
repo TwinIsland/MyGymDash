@@ -509,3 +509,7 @@ button.thumb { cursor: zoom-in; }
 }
 .lift-pr { width: 16px; height: 16px; vertical-align: -3px; margin-left: 6px; }
 @media (max-width: 575.98px) { .btn-export { width: 100%; } }
+
+/* Personal signature next to the brand: "for TwinIsland" in Great Vibes (SIL OFL 1.1), outlined to SVG paths. */
+.brand-sig { height: 22px; width: auto; margin-left: 2px; transform: translateY(3px); opacity: .95; }
+@media (max-width: 359.98px) { .brand-sig { height: 18px; } }
