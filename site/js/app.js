@@ -634,13 +634,27 @@ function probeCredits() {
 }
 
 function setupNavSpy() {
+  // Scroll-position spy: the active link is the last visible section whose top has passed
+  // a line just below the sticky nav. Pinned to the first section at the very top and to
+  // the last one at the very bottom, so short sections (e.g. the overview header) still win.
   const links = [...document.querySelectorAll('.nav-links a[href^="#"]')];
-  const map = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
-  if (!('IntersectionObserver' in window)) return;
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { links.forEach((a) => a.classList.remove('active')); map.get(e.target.id)?.classList.add('active'); } });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  const pairs = links.map((a) => [a, document.getElementById(a.getAttribute('href').slice(1))]).filter(([, el]) => el);
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const vis = pairs.filter(([a, el]) => !a.hidden && el.offsetParent !== null && !el.hidden);
+    if (!vis.length) return;
+    const line = 96;
+    let cur = vis[0];
+    if (scrollY <= 4) cur = vis[0];
+    else if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = vis[vis.length - 1];
+    else for (const p of vis) { if (p[1].getBoundingClientRect().top - line <= 0) cur = p; }
+    links.forEach((a) => a.classList.toggle('active', a === cur[0]));
+  };
+  const req = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  addEventListener('scroll', req, { passive: true });
+  addEventListener('resize', req);
+  update();
 }
 
 let resizeTimer = null;
