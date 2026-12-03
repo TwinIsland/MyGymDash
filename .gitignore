@@ -1,0 +1,5 @@
+# raw API dumps may contain private data; never commit
+raw/
+*.raw.json
+xunji_*.json
+.env
