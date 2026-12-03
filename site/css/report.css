@@ -122,3 +122,4 @@ table.t .mv b { color: var(--ink); font-weight: 500; }
   .stage-inner { transform: none !important; height: auto !important; }
   .sheet { width: var(--content-w); margin: 0; padding: 0; box-shadow: none; background: #fff; }
 }
+.brand-sig { height: 20px; width: auto; transform: translateY(3px); filter: brightness(.62) saturate(1.2); }

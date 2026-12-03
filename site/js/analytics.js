@@ -5,20 +5,16 @@ import {
   movingAverageDays, mean, sum, prIndices, bestIndex, pairComposition,
 } from './metrics.js';
 
+import { SETTINGS, planDays, planText, prefixRegex } from './settings.js';
+
 export { MUSCLES };
 
-/** The user's split: Mon 胸+三头, Tue 背+二头, Wed 腿, Fri 肩+手臂, Sat 全身 (weekday index, Monday = 0). */
-export const PLAN_DAYS = [0, 1, 2, 4, 5];
+/** Planned training weekdays (Monday = 0) and main lifts come from settings.js (defaults = the user's split). */
+export const PLAN_DAYS = planDays();
 export const PLAN_PER_WEEK = PLAN_DAYS.length;
+export const PLAN_TEXT = planText();
 
-export const MAIN_LIFTS = [
-  { key: 'bench', label: '卧推', match: /^杠铃卧推/ },
-  { key: 'squat', label: '深蹲', match: /^杠铃深蹲|^深蹲/ },
-  { key: 'deadlift', label: '硬拉', match: /^硬拉|^传统硬拉|^相扑硬拉/ },
-  { key: 'ohp', label: '推肩', match: /^哑铃推肩|^站姿杠铃推举|^坐姿杠铃推举|^杠铃推举/ },
-  { key: 'row', label: '划船', match: /^杠铃划船/ },
-  { key: 'pullup', label: '引体', match: /^引体向上/ },
-];
+export const MAIN_LIFTS = SETTINGS.lifts.map((l) => ({ key: l.key, label: l.label, match: prefixRegex(l.match) }));
 
 /** Body weight (kg) on or before a date (else the first known); null when there is none. */
 export function bodyweightLookup(bodyRecords) {

@@ -1,12 +1,13 @@
 // report.js — printable training report (A4). Same data pipeline as the dashboard
 // (adapter → analytics → metrics), rendered once into a fixed-width sheet with SVG charts,
 // so "Save as PDF" gives vector charts. No network calls beyond the static data files.
+import { SETTINGS, applyChrome } from './settings.js'; // first: applies the configured time zone
 import { normalizeTrains, normalizeBody } from './adapter.js';
 import { loadExerciseMap, MUSCLES } from './exercise-map.js';
-import { dateInTZ, periodWindow, addDays, mean } from './metrics.js';
+import { TZ, dateInTZ, periodWindow, addDays, mean } from './metrics.js';
 import {
   enrich, weekly, periodTotals, liftSeries, liftStats, cardioRecords, bodySeries, muscleSetsPerWeek,
-  MAIN_LIFTS, PLAN_PER_WEEK,
+  MAIN_LIFTS, PLAN_PER_WEEK, PLAN_TEXT,
 } from './analytics.js';
 import {
   configure, mount, theme, sparkline, volumeTrendOption, adherenceOption, liftOption, cardioMiniOption, bodyOption,
@@ -23,7 +24,7 @@ const WD = ['日', '一', '二', '三', '四', '五', '六'];
 const dayOf = (ds) => { const [y, m, d] = ds.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)); };
 const fmtD = (ds, wd = false) => { const d = dayOf(ds); return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}${wd ? ` 周${WD[d.getUTCDay()]}` : ''}`; };
 const fmtMD = (ds) => `${Number(ds.slice(5, 7))}/${Number(ds.slice(8, 10))}`;
-const TIME_FMT = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Singapore', hour: '2-digit', minute: '2-digit', hour12: false });
+const TIME_FMT = new Intl.DateTimeFormat('zh-CN', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false });
 const fmtDur = (s) => { if (!s) return '—'; const m = Math.round(s / 60); return m < 60 ? `${m} 分` : `${Math.floor(m / 60)} 时 ${pad(m % 60)} 分`; };
 const fmtPace = (s) => (s ? `${Math.floor(s / 60)}′${pad(Math.round(s % 60))}″` : '—');
 const isCycling = (c) => /cycl|骑|单车/i.test(`${c.preset || ''} ${c.name}`);
@@ -49,11 +50,12 @@ async function fetchJson(url) {
 const params = new URLSearchParams(location.search);
 const DEMO = params.get('demo') === '1';
 const DATA = DEMO ? 'data/demo/' : 'data/';
-let period = ['4W', '12W', '6M', 'ALL'].includes(params.get('period')) ? params.get('period') : '12W';
+let period = ['4W', '12W', '6M', 'ALL'].includes(params.get('period')) ? params.get('period') : SETTINGS.period;
 
 const S = { sessions: [], body: [], lifts: {}, cardio: [], today: dateInTZ(new Date()), gen: null, placeholder: false };
 
 async function main() {
+  applyChrome();
   $('#backLink').href = DEMO ? './?demo=1' : './';
   const [tr, bd] = await Promise.all([fetchJson(`${DATA}trains.json`), fetchJson(`${DATA}body.json`), loadExerciseMap()]);
   if (!tr) { $('#rRange').textContent = '无法读取训练数据，暂时不能生成报表。'; return; }
@@ -96,7 +98,7 @@ async function render() {
   $('#rPeriod').textContent = PERIOD_LABEL[period];
   $('#rRange').textContent = `${fmtD(win.start, true)} 至 ${fmtD(win.end, true)} · ${win.weeks.length} 周 · 对比上一个同长区间 ${fmtD(win.prevStart)} 至 ${fmtD(win.prevEnd)}`;
   $('#rMeta').innerHTML = `生成于 ${esc(fmtD(dateInTZ(new Date())))} ${TIME_FMT.format(new Date())}${S.placeholder ? '<span class="sample">示例数据</span>' : ''}`;
-  $('#rSource').textContent = `数据来源：训记 App（经 GitHub Actions 同步）${S.gen ? ` · 数据更新于 ${dateInTZ(S.gen)} ${TIME_FMT.format(S.gen)}（新加坡时间）` : ''} · 时间按 Asia/Singapore 计算`;
+  $('#rSource').textContent = `数据来源：训记 App（经 GitHub Actions 同步）${S.gen ? ` · 数据更新于 ${dateInTZ(S.gen)} ${TIME_FMT.format(S.gen)}（${TZ}）` : ''} · 时间按 ${TZ} 计算`;
 
   const body = $('#rBody');
   body.innerHTML = [kpis(ctx), volume(ctx), lifts(ctx), plan(ctx), cardio(ctx), bodySec(ctx), log(ctx)].join('');
@@ -175,7 +177,7 @@ function plan({ win, firstTrain }) {
   const done = w.strength.reduce((a, n, i) => a + Math.min(n, w.planned[i]), 0);
   const full = w.strength.filter((n, i) => w.planned[i] && n >= w.planned[i]).length;
   if (!S.sessions.some((s) => s.kind !== 'cardio' && s.datestr >= win.start && s.datestr <= win.end)) {
-    return sec('Consistency', '计划执行', empty(`区间内没有力量训练记录。计划为每周 ${PLAN_PER_WEEK} 次（周一 胸+三头 · 周二 背+二头 · 周三 腿 · 周五 肩+手臂 · 周六 全身）。`));
+    return sec('Consistency', '计划执行', empty(`区间内没有力量训练记录。计划为每周 ${PLAN_PER_WEEK} 次（${PLAN_TEXT}）。`));
   }
   return sec('Consistency', '计划执行与肌群分布', `${strip([
     ['完成率', planned ? `${Math.round((done / planned) * 100)}<small>%</small>` : '—', `${done} / ${planned} 次`],

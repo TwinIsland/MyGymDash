@@ -43,15 +43,17 @@
       requestGapSeconds: '2',
     };
   </script>
+  <script type="module">import { applyChrome } from './js/settings.js'; applyChrome();</script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <nav class="app-nav" aria-label="主导航">
     <div class="container-xl">
-      <a class="brand" href="./"><img class="brand-logo" src="img/logo.svg" alt="" width="24" height="24">MyGymDash</a>
+      <a class="brand" href="./"><img class="brand-logo" src="img/logo.svg" alt="" width="24" height="24">MyGymDash<img class="brand-sig" src="img/signature.svg" alt="for TwinIsland" height="22"></a>
       <div class="nav-links">
         <a href="./">看板</a>
         <a href="help.html" aria-current="page">帮助</a>
+        <a href="settings.html">设置</a>
       </div>
       <div class="nav-meta"></div>
     </div>
