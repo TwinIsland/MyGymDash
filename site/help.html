@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使用帮助 · MyGymDash</title>
+  <meta name="description" content="MyGymDash 使用帮助：手动同步、按日期范围同步、修改定时、更换密钥、重新部署与清理运行记录。">
+  <meta name="theme-color" content="#111110">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='4.5' y='4.5' width='23' height='23' fill='none' stroke='%23978365'/%3E%3Cpath d='M9 16h14M11 12v8M21 12v8' stroke='%23cbb99f' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <!--
+    ===== EDIT HERE =====  All workflow / input / secret names and schedules used on this page.
+    The page is static documentation only: it never calls GitHub or any API and holds no token.
+    Elements with data-k="<key>" are filled from this object; data-k-list renders lists.
+  -->
+  <script>
+    window.HELP = {
+      repoSettingsHint: '仓库页面 → Settings',
+      syncWorkflowName: 'sync',
+      syncWorkflowFile: '.github/workflows/sync.yml',
+      pagesWorkflowName: 'pages',
+      pagesWorkflowFile: '.github/workflows/pages.yml',
+      cleanupWorkflowName: 'cleanup',
+      cleanupWorkflowFile: '.github/workflows/cleanup.yml',
+      inputDate: 'date',
+      inputStart: 'start_date',
+      inputEnd: 'end_date',
+      maxRangeDays: '92',
+      dateFormat: 'YYYY-MM-DD',
+      cron: '7,37 * * * *',
+      cronMeaning: '每 30 分钟一次（UTC 每小时的第 7 和第 37 分钟）',
+      cleanupCron: '10 16 * * *',
+      cleanupLocal: '每天 00:10（新加坡时间）',
+      tzVar: 'SYNC_TZ',
+      tzDefault: 'Asia/Singapore',
+      tzOffset: 'UTC+8',
+      secretTrain: 'XUNJI_TRAIN_KEY',
+      secretBody: 'XUNJI_BODY_KEY',
+      concurrencyGroup: 'xunji-api',
+      requestGapSeconds: '2',
+    };
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <nav class="app-nav" aria-label="主导航">
+    <div class="container-xl">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">MG</span>MyGymDash</a>
+      <div class="nav-links">
+        <a href="./">看板</a>
+        <a href="help.html" aria-current="page">帮助</a>
+      </div>
+      <div class="nav-meta"></div>
+    </div>
+  </nav>
+
+  <main id="main" class="container-xl">
+    <header class="page-head" style="display:block">
+      <div class="eyebrow">使用帮助</div>
+      <h1>同步、定时与部署</h1>
+      <p>数据由 GitHub Actions 定时从训记拉取并提交到仓库，然后自动重新部署这个网站。本页只是说明文档，不会调用任何接口。</p>
+      <nav class="toc" aria-label="目录">
+        <a href="#manual">立即同步</a>
+        <a href="#range">按日期范围同步</a>
+        <a href="#schedule">修改定时</a>
+        <a href="#keys">更换密钥</a>
+        <a href="#pages">网站部署</a>
+        <a href="#cleanup">清理运行记录</a>
+        <a href="#limits">限流与日志</a>
+        <a href="#demo">示例数据</a>
+      </nav>
+    </header>
+
+    <div class="doc">
+      <section id="manual" style="border-top:0;margin-top:0;padding-top:0">
+        <div class="eyebrow">01</div>
+        <h2>现在就同步一次</h2>
+        <h3>在电脑浏览器里</h3>
+        <ol>
+          <li>打开 GitHub 上的这个仓库，点顶部的 <strong>Actions</strong>。</li>
+          <li>在左侧列表里选择工作流 <code data-k="syncWorkflowName"></code>。</li>
+          <li>点右侧的 <kbd>Run workflow</kbd>，分支保持 <code>main</code>，输入框全部留空，再点绿色的 <kbd>Run workflow</kbd>。</li>
+          <li>全部留空时会同步<strong>今天和昨天</strong>。运行完成后如果数据有变化，会自动提交并重新部署网站，通常一两分钟后刷新本站即可看到。</li>
+        </ol>
+        <h3>在 GitHub 手机 App 里</h3>
+        <ol>
+          <li>打开仓库页面，向下找到 <strong>Actions</strong>（在 “Code / Issues / Pull requests” 那一组入口里）。</li>
+          <li>点工作流 <code data-k="syncWorkflowName"></code>，再点右上角的 <strong>⋯</strong> 菜单或页面上的 <kbd>Run workflow</kbd>。</li>
+          <li>输入框留空，确认运行。</li>
+        </ol>
+        <div class="note">如果 App 里看不到 Run workflow，可以用手机浏览器打开 github.com（必要时切换到“桌面版网站”），步骤与电脑相同。</div>
+      </section>
+
+      <section id="range">
+        <div class="eyebrow">02</div>
+        <h2>同步某一天或一段日期</h2>
+        <p>点 <kbd>Run workflow</kbd> 后会看到三个输入框，格式都是 <code data-k="dateFormat"></code>，默认都为空：</p>
+        <table class="tbl">
+          <thead><tr><th>输入</th><th>作用</th></tr></thead>
+          <tbody>
+            <tr><td><code data-k="inputDate"></code></td><td>只同步这一天。</td></tr>
+            <tr><td><code data-k="inputStart"></code> + <code data-k="inputEnd"></code></td><td>同步这段日期（首尾都包含），最长 <span data-k="maxRangeDays"></span> 天。只填其中一个时，等同于同步那一天。</td></tr>
+            <tr><td>三个都留空</td><td>同步今天和昨天。</td></tr>
+          </tbody>
+        </table>
+        <p>注意：<code data-k="inputDate"></code> 不能和日期范围同时填写。</p>
+        <pre>示例：补齐 11 月的全部记录
+<span data-k="inputStart"></span> = 2026-11-01
+<span data-k="inputEnd"></span>   = 2026-11-30</pre>
+        <p>“今天”按仓库变量 <code data-k="tzVar"></code> 计算，默认 <code data-k="tzDefault"></code>（<span data-k="tzOffset"></span>）。要修改：<span data-k="repoSettingsHint"></span> → <strong>Secrets and variables</strong> → <strong>Actions</strong> → <strong>Variables</strong> 标签页，新建或编辑 <code data-k="tzVar"></code>，值写 IANA 时区名，例如 <code>Asia/Shanghai</code>。</p>
+      </section>
+
+      <section id="schedule">
+        <div class="eyebrow">03</div>
+        <h2>修改自动同步的时间</h2>
+        <p>定时写在 <code data-k="syncWorkflowFile"></code> 的 <code>schedule</code> 里，当前是：</p>
+        <pre>- cron: "<span data-k="cron"></span>"</pre>
+        <p>含义：<span data-k="cronMeaning"></span>。改频率只需修改这一行（可以直接在 GitHub 网页上点文件右上角的铅笔图标编辑并提交）。</p>
+        <div class="note"><strong>cron 用的是 UTC 时间。</strong>新加坡时间（SGT）= UTC+8，所以把想要的本地时间减 8 小时再写进去；跨过零点时日期也要往前一天。</div>
+        <table class="tbl">
+          <thead><tr><th>想要的效果</th><th>cron（UTC）</th></tr></thead>
+          <tbody>
+            <tr><td>当前设置</td><td><code data-k="cron"></code></td></tr>
+            <tr><td>每小时一次（第 7 分钟）</td><td><code>7 * * * *</code></td></tr>
+            <tr><td>每天 23:00 SGT（= 15:00 UTC）</td><td><code>0 15 * * *</code></td></tr>
+            <tr><td>每天 07:30 SGT（= 前一天 23:30 UTC）</td><td><code>30 23 * * *</code></td></tr>
+            <tr><td>每天 12:00 和 22:00 SGT（= 04:00、14:00 UTC）</td><td><code>0 4,14 * * *</code></td></tr>
+          </tbody>
+        </table>
+        <ul>
+          <li>GitHub 的定时任务<strong>可能延迟</strong>几分钟到几十分钟，高峰期偶尔会跳过一次，这是正常的。避开整点（如写 7 分而不是 0 分）能稍微减少延迟。</li>
+          <li>仓库<strong>连续 60 天没有任何活动</strong>时，GitHub 会自动停用定时任务。之后到 <strong>Actions</strong> → 工作流 <code data-k="syncWorkflowName"></code> 页面点 <kbd>Enable workflow</kbd> 即可恢复。（同步提交新数据本身算作活动，所以只要一直有新训练，通常不会被停用。）</li>
+        </ul>
+      </section>
+
+      <section id="keys">
+        <div class="eyebrow">04</div>
+        <h2>更换密钥</h2>
+        <table class="tbl">
+          <thead><tr><th>Secret</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td><code data-k="secretTrain"></code></td><td>训练数据密钥，<strong>必需</strong>。</td></tr>
+            <tr><td><code data-k="secretBody"></code></td><td>身体数据（体重、体脂）密钥，可选；没有设置时跳过身体数据。</td></tr>
+          </tbody>
+        </table>
+        <ol>
+          <li>在 <strong>训记 App</strong> 里重新申请（重新生成）对应的密钥，旧密钥随即失效。</li>
+          <li>打开 <span data-k="repoSettingsHint"></span> → <strong>Secrets and variables</strong> → <strong>Actions</strong> → <strong>Secrets</strong> 标签页。</li>
+          <li>点对应 Secret 右侧的铅笔图标（Update），粘贴新密钥并保存。</li>
+          <li>按第 01 节手动运行一次 <code data-k="syncWorkflowName"></code>，确认可以正常同步。</li>
+        </ol>
+        <div class="note">密钥只保存在 GitHub Secrets 里。不要把它写进任何文件、Issue 或提交信息；这个仓库是公开的。</div>
+      </section>
+
+      <section id="pages">
+        <div class="eyebrow">05</div>
+        <h2>网站部署</h2>
+        <p>同步任务<strong>只有在数据发生变化时</strong>才会向 <code>main</code> 提交，并随后自动触发部署工作流 <code data-k="pagesWorkflowName"></code>。修改 <code>site/</code> 下的文件并推送到 <code>main</code> 时也会自动部署。</p>
+        <h3>手动重新部署</h3>
+        <ol>
+          <li><strong>Actions</strong> → 工作流 <code data-k="pagesWorkflowName"></code> → <kbd>Run workflow</kbd>（分支 <code>main</code>）。</li>
+          <li>完成后刷新网站。浏览器缓存较顽固时可以强制刷新（Ctrl/Cmd + Shift + R）。</li>
+        </ol>
+        <p>第一次使用需要在 <span data-k="repoSettingsHint"></span> → <strong>Pages</strong> 里把 <strong>Source</strong> 设为 <strong>GitHub Actions</strong>。</p>
+      </section>
+
+      <section id="cleanup">
+        <div class="eyebrow">06</div>
+        <h2>清理旧的运行记录</h2>
+        <p>同步每 30 分钟运行一次，运行记录会越积越多。工作流 <code data-k="cleanupWorkflowName"></code>（<code data-k="cleanupWorkflowFile"></code>）会自动清理：</p>
+        <ul>
+          <li><strong>何时运行：</strong><span data-k="cleanupLocal"></span>，即 cron <code data-k="cleanupCron"></code>（UTC）。也可以在 <strong>Actions</strong> → <code data-k="cleanupWorkflowName"></code> → <kbd>Run workflow</kbd> 手动运行，没有任何输入项。</li>
+          <li><strong>删除什么：</strong>工作流 <code data-k="syncWorkflowName"></code> 中<strong>今天之前创建、且已经结束</strong>的运行记录（“今天”同样按 <code data-k="tzVar"></code> 计算，默认 <code data-k="tzDefault"></code>）。清理后只保留今天的运行记录。</li>
+          <li><strong>不会动什么：</strong>只删除运行记录和它们的日志；不会改动任何数据、提交、其他工作流，也不会影响正在运行的任务。</li>
+        </ul>
+      </section>
+
+      <section id="limits">
+        <div class="eyebrow">07</div>
+        <h2>限流、失败与日志</h2>
+        <ul>
+          <li>同步时<strong>每一天的数据发一次请求</strong>，请求之间间隔 <span data-k="requestGapSeconds"></span> 秒，所以同步 <span data-k="maxRangeDays"></span> 天大约需要几分钟。</li>
+          <li>如果接口提示“请求过于频繁”，任务会等待后<strong>重试一次</strong>。</li>
+          <li>某一天同步失败时，会<strong>保留那一天原来的数据</strong>，并在日志里标记为 <code>FAILED</code>；其他日期照常更新。</li>
+          <li><code data-k="syncWorkflowName"></code> 和 probe 共用并发组 <code data-k="concurrencyGroup"></code>，同时触发时会<strong>排队</strong>依次执行，而不是并行请求接口。</li>
+          <li>日志里<strong>从不打印接口返回内容</strong>，只显示每天的状态和条数。</li>
+        </ul>
+      </section>
+
+      <section id="demo">
+        <div class="eyebrow">08</div>
+        <h2>示例数据</h2>
+        <p>想看所有图表在数据充足时的样子，可以打开 <a href="./?demo=1">示例数据视图</a>（约 6 周的模拟训练、有氧和体重数据，导航栏会显示 “示例数据” 标记）。示例数据保存在 <code>site/data/demo/</code>，不会被同步覆盖，也不会混入真实数据。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="app-foot">
+    <div class="container-xl">
+      <div class="links mb-2"><a href="./">返回看板</a><a href="./?demo=1">查看示例数据</a></div>
+      <p class="mb-0">Exercise illustrations: Everkinetic (Greg Priday), CC BY-SA 4.0, modified. Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT). <a id="creditsLink" href="assets/CREDITS.md" hidden>完整署名与许可</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var H = window.HELP || {};
+      document.querySelectorAll('[data-k]').forEach(function (el) {
+        var k = el.getAttribute('data-k');
+        el.textContent = H[k] != null ? H[k] : k;
+      });
+      var a = document.getElementById('creditsLink');
+      fetch(a.getAttribute('href'), { method: 'HEAD' }).then(function (r) { if (r.ok) a.hidden = false; }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>

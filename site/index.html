@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyGymDash · 训练看板</title>
+  <meta name="description" content="个人训练数据看板：训练量趋势、力量进步、有氧与身体数据（数据来自训记）。">
+  <meta name="theme-color" content="#111110">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='4.5' y='4.5' width='23' height='23' fill='none' stroke='%23978365'/%3E%3Cpath d='M9 16h14M11 12v8M21 12v8' stroke='%23cbb99f' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" integrity="sha384-Mx5lkUEQPM1pOJCwFtUICyX45KNojXbkWdYhkKUKsbv391mavbfoAmONbzkgYPzR" crossorigin="anonymous"></script>
+  <script defer src="assets/exercises/lookup.js"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <nav class="app-nav" aria-label="主导航">
+    <div class="container-xl">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">MG</span>MyGymDash</a>
+      <div class="nav-links">
+        <a href="#overview">概览</a>
+        <a href="#volume">训练量</a>
+        <a href="#strength">力量</a>
+        <a href="#consistency">一致性</a>
+        <a href="#cardio">有氧</a>
+        <a href="#body">身体</a>
+        <a href="#sessions">记录</a>
+        <a href="help.html">帮助</a>
+      </div>
+      <div class="nav-meta">
+        <a id="sampleBadge" class="badge-sample" href="./" title="当前显示的是示例数据，点击查看真实数据" hidden>示例数据</a>
+        <span class="updated num" id="updated"></span>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="container-xl">
+    <div id="fatal" hidden></div>
+
+    <div id="dash">
+      <header class="page-head" id="overview">
+        <div>
+          <div class="eyebrow" id="todayLabel">&nbsp;</div>
+          <h1>训练概览</h1>
+          <p id="headSummary">正在加载数据…</p>
+        </div>
+        <div class="period">
+          <div class="eyebrow">区间</div>
+          <div class="seg" id="periodSeg" role="group" aria-label="统计区间">
+            <button type="button" data-p="4W">4W</button>
+            <button type="button" data-p="12W" aria-pressed="true">12W</button>
+            <button type="button" data-p="6M">6M</button>
+            <button type="button" data-p="ALL">ALL</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="kpis" id="kpis" aria-label="关键指标">
+        <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
+        <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
+        <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
+        <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
+        <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
+        <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
+      </section>
+
+      <!-- Weekly volume -->
+      <section class="section" id="volume" aria-labelledby="volTitle">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">训练量趋势</div>
+              <h2 class="panel-title" id="volTitle">每周训练量</h2>
+              <p class="panel-sub" id="volSub">按肌群堆叠（kg）· 虚线为 4 周滚动均值 · 下方为每周训练时长与次数</p>
+            </div>
+            <div class="head-stats" id="volStats"></div>
+          </div>
+          <p class="inline-note" id="volNote" hidden><span class="ico" data-icon="info-circle" aria-hidden="true"></span>还没有力量训练记录 — 记录后这里会按胸、背、腿、肩、手臂、核心堆叠显示每周训练量和 4 周均值。</p>
+          <div class="chart chart-lg" id="volChart" role="img" aria-label="每周训练量趋势"></div>
+        </div>
+      </section>
+
+      <!-- Strength small multiples -->
+      <section class="section" id="strength" aria-labelledby="strTitle">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">力量进步</div>
+            <h2 class="panel-title" id="strTitle">主项估算 1RM</h2>
+            <p class="panel-sub">Epley 公式，每次训练取最重的一组 · 绿线为区间内最小二乘趋势 · ◆ 为个人纪录 · 点击放大</p>
+          </div>
+        </div>
+        <div class="lifts" id="lifts"></div>
+      </section>
+
+      <!-- Consistency -->
+      <section class="section" id="consistency" aria-labelledby="conTitle">
+        <div class="panel mb-4">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">一致性</div>
+              <h2 class="panel-title" id="conTitle">训练日历</h2>
+              <p class="panel-sub" id="calNote"></p>
+            </div>
+            <div class="seg" id="calSeg" role="group" aria-label="日历着色依据">
+              <button type="button" data-metric="volume">训练量</button>
+              <button type="button" data-metric="duration">时长</button>
+            </div>
+          </div>
+          <div class="chart chart-cal" id="calChart" role="img" aria-label="训练日历热力图"></div>
+        </div>
+        <div class="row gap-grid">
+          <div class="col-lg-6">
+            <div class="panel">
+              <div class="panel-head">
+                <div>
+                  <div class="eyebrow">计划完成</div>
+                  <h3 class="panel-title">每周力量训练 vs 计划</h3>
+                  <p class="panel-sub">计划：周一 胸+三头 · 周二 背+二头 · 周三 腿 · 周五 肩+手臂 · 周六 全身</p>
+                </div>
+                <div class="head-stats" id="adhStats"></div>
+              </div>
+              <div class="chart" id="adhChart" role="img" aria-label="每周计划完成情况"></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="panel">
+              <div class="panel-head">
+                <div>
+                  <div class="eyebrow">肌群分布</div>
+                  <h3 class="panel-title">每周平均训练组数</h3>
+                  <p class="panel-sub">主要肌群计 1 组，辅助肌群计 0.5 组</p>
+                </div>
+              </div>
+              <div class="musclemap" id="muscleMap"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cardio -->
+      <section class="section" id="cardio" aria-labelledby="carTitle">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">有氧</div>
+              <h2 class="panel-title" id="carTitle">有氧趋势</h2>
+              <p class="panel-sub">跑步、骑行、椭圆机，以及从 Apple 健康导入的运动</p>
+            </div>
+          </div>
+          <div id="cardioBody"></div>
+        </div>
+      </section>
+
+      <!-- Body -->
+      <section class="section" id="body" aria-labelledby="bodyTitle" hidden>
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">身体</div>
+              <h2 class="panel-title" id="bodyTitle">体重与体成分</h2>
+              <p class="panel-sub">点为每日体重，金线为 7 日均值，绿线为体脂率（右轴）</p>
+            </div>
+          </div>
+          <div class="stat-strip mb-3" id="bodyStats"></div>
+          <div class="row gap-grid">
+            <div class="col-lg-8" id="bodyMainCol"><div class="chart chart-lg" id="bodyChart" role="img" aria-label="体重与体脂趋势"></div></div>
+            <div class="col-lg-4" id="compCol">
+              <div class="eyebrow mb-2">去脂体重 / 脂肪量（kg）</div>
+              <div class="chart" id="compChart" role="img" aria-label="去脂体重与脂肪量"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sessions -->
+      <section class="section" id="sessions" aria-labelledby="sessTitle">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">记录</div>
+              <h2 class="panel-title" id="sessTitle">训练记录</h2>
+            </div>
+            <div class="seg" id="sessSeg" role="group" aria-label="筛选训练类型">
+              <button type="button" data-f="all">全部</button>
+              <button type="button" data-f="strength">力量</button>
+              <button type="button" data-f="cardio">有氧</button>
+            </div>
+          </div>
+          <div class="sess-list" id="sessList"></div>
+          <div class="text-center mt-3"><button type="button" class="btn btn-ghost" id="sessMore" hidden>显示更多</button></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="app-foot">
+    <div class="container-xl">
+      <div class="links mb-2">
+        <a href="help.html">使用帮助</a>
+        <a id="demoLink" href="?demo=1">查看示例数据</a>
+        <a href="https://github.com/Foveluy/Xunji-movements" rel="noopener">训记动作名表</a>
+      </div>
+      <p class="mb-1" id="attribution"><span id="attrText">Exercise illustrations: Everkinetic (Greg Priday), CC BY-SA 4.0, modified. Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT).</span> <a id="creditsLink" href="assets/CREDITS.md" hidden>完整署名与许可</a></p>
+      <p class="mb-1">图表 Apache ECharts（Apache-2.0）· 界面 Bootstrap（MIT）· 配色 Radix Colors（MIT）</p>
+      <p class="mb-0 num" id="footUpdated"></p>
+    </div>
+  </footer>
+
+  <!-- Session detail -->
+  <div class="offcanvas offcanvas-end detail" tabindex="-1" id="detail" aria-labelledby="detailTitle">
+    <div class="offcanvas-header">
+      <div style="min-width:0">
+        <div class="eyebrow">训练详情</div>
+        <h2 class="detail-title" id="detailTitle"></h2>
+        <div class="detail-sub num" id="detailSub"></div>
+      </div>
+      <button type="button" class="btn-close-x" data-bs-dismiss="offcanvas" aria-label="关闭"><span class="ico" data-icon="x" aria-hidden="true"></span><span class="fallback" aria-hidden="true">×</span></button>
+    </div>
+    <div class="offcanvas-body" id="detailBody"></div>
+  </div>
+
+  <!-- Lift zoom -->
+  <div class="modal fade" id="liftModal" tabindex="-1" aria-labelledby="liftModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-fullscreen-sm-down">
+      <div class="modal-content lift-modal">
+        <div class="modal-header">
+          <div>
+            <div class="eyebrow">力量进步</div>
+            <h2 class="detail-title" id="liftModalTitle"></h2>
+          </div>
+          <button type="button" class="btn-close-x" data-bs-dismiss="modal" aria-label="关闭"><span class="ico" data-icon="x" aria-hidden="true"></span><span class="fallback" aria-hidden="true">×</span></button>
+        </div>
+        <div class="modal-body">
+          <div class="stat-strip mb-3" id="liftModalStats"></div>
+          <div class="chart chart-xl" id="liftModalChart" role="img"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

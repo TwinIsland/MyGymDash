@@ -1,0 +1,49 @@
+# Deploys site/ to GitHub Pages.
+# Triggers: pushes to main that touch site/**, manual runs, and the sync workflow
+# (`gh workflow run pages.yml --ref main` after it commits new data). workflow_call is kept
+# so another workflow can also `uses: ./.github/workflows/pages.yml`.
+name: pages
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # always deploy the latest committed data, whatever triggered us
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    # Job-level concurrency: a deploy queued behind another never cancels it, and a caller
+    # workflow holding its own concurrency group cannot deadlock with this one.
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

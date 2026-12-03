@@ -1,0 +1,9681 @@
+{
+ "schema": "mygymdash/1",
+ "placeholder": true,
+ "generated_at": "2026-12-03T06:30:00+08:00",
+ "trains": [
+  {
+   "localid": 2026101980465990,
+   "datestr": "2026-10-19",
+   "title": "胸 + 三头",
+   "start": 1792408080000,
+   "end": 1792410879000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "5",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "14",
+       "unit": "kg",
+       "reps": "10",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "15",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "17.5",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "17.5",
+          "unit": "kg",
+          "reps": "12"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "17.5",
+          "unit": "kg",
+          "reps": "13"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026102075830709,
+   "datestr": "2026-10-20",
+   "title": "步行",
+   "start": 1792469880000,
+   "end": 1792472255803,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 2375,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "3.43",
+        "calories": "182",
+        "workoutTime": "2375.8033227351643",
+        "avgHeartRate": "98",
+        "maxHeartRate": "119",
+        "minHeartRate": "67"
+       },
+       "heartRate": {
+        "avg": 98,
+        "max": 119,
+        "min": 67,
+        "duration": 2375
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026102068698451,
+   "datestr": "2026-10-20",
+   "title": "背 + 二头",
+   "start": 1792494780000,
+   "end": 1792497866000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "5",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "8",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "7",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "6",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "8",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "10",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "12",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "11",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "10",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "10",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "12",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "9"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "8",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026102189343340,
+   "datestr": "2026-10-21",
+   "title": "腿",
+   "start": 1792537560000,
+   "end": 1792541527000,
+   "trainColor": "#00a888",
+   "movements": [
+    {
+     "name": "杠铃深蹲",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "20",
+       "unit": "kg",
+       "reps": "10",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "5",
+       "time": 65,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "3",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "6",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "5",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "5",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "4",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "罗马尼亚硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "6",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "90",
+       "unit": "kg",
+       "reps": "8",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "90",
+       "unit": "kg",
+       "reps": "10",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "90",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 2
+    },
+    {
+     "name": "腿举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "160",
+       "unit": "kg",
+       "reps": "10",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "160",
+       "unit": "kg",
+       "reps": "11",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "160",
+       "unit": "kg",
+       "reps": "11",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "8",
+       "dropSets": [
+        {
+         "weight": "120",
+         "unit": "kg",
+         "reps": "10"
+        },
+        {
+         "weight": "80",
+         "unit": "kg",
+         "reps": "11"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿腿屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "13",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "15",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "13",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "腿弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "12",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "12",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "12",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 900,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.17",
+        "kcal": "157",
+        "workoutTime": "900"
+       },
+       "heartRate": {
+        "avg": 131,
+        "max": 147,
+        "min": 100,
+        "duration": 900
+       }
+      }
+     ],
+     "index": 6
+    }
+   ],
+   "heartRate": {
+    "avg": 118,
+    "max": 163,
+    "min": 86,
+    "duration": 3967
+   }
+  },
+  {
+   "localid": 2026102274752736,
+   "datestr": "2026-10-22",
+   "title": "跑步",
+   "start": 1792623840000,
+   "end": 1792625764000,
+   "trainColor": "#e76624",
+   "heartRate": {
+    "avg": 150,
+    "max": 166,
+    "min": 113,
+    "duration": 1924
+   },
+   "movements": [
+    {
+     "index": 1,
+     "name": "跑步",
+     "type": "",
+     "exetype": "cardio",
+     "cardio": true,
+     "recordPreset": "running",
+     "metrics": {
+      "distance": "5.67",
+      "pace": "5:39",
+      "workoutTime": "1924",
+      "kcal": "374",
+      "avgHeartRate": "150",
+      "maxHeartRate": "162"
+     },
+     "sets": []
+    }
+   ]
+  },
+  {
+   "localid": 2026102244297779,
+   "datestr": "2026-10-22",
+   "title": "步行",
+   "start": 1792644480000,
+   "end": 1792648157321,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3677,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "5.63",
+        "calories": "281",
+        "workoutTime": "3677.3219753013614",
+        "avgHeartRate": "105",
+        "maxHeartRate": "127",
+        "minHeartRate": "70"
+       },
+       "heartRate": {
+        "avg": 105,
+        "max": 127,
+        "min": 70,
+        "duration": 3677
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026102369530768,
+   "datestr": "2026-10-23",
+   "title": "肩 + 手臂",
+   "start": 1792753740000,
+   "end": 1792756676000,
+   "trainColor": "#d28e05",
+   "movements": [
+    {
+     "name": "哑铃推肩",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12",
+       "unit": "kg",
+       "reps": "12",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "22",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "22",
+       "unit": "kg",
+       "reps": "9",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "22",
+       "unit": "kg",
+       "reps": "9",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "22",
+       "unit": "kg",
+       "reps": "7",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 1
+    },
+    {
+     "name": "侧平举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "12",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "14",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "12",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "11",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "8.5",
+       "dropSets": [
+        {
+         "weight": "8",
+         "unit": "kg",
+         "reps": "9"
+        },
+        {
+         "weight": "5",
+         "unit": "kg",
+         "reps": "13"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "面拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "12",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "绳索臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "20",
+       "unit": "kg",
+       "reps": "13",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "20",
+       "unit": "kg",
+       "reps": "12",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "20",
+       "unit": "kg",
+       "reps": "11",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026102418024822,
+   "datestr": "2026-10-24",
+   "title": "全身",
+   "start": 1792808820000,
+   "end": 1792812400000,
+   "trainColor": "#9887ef",
+   "movements": [
+    {
+     "name": "硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "52.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "105",
+       "unit": "kg",
+       "reps": "2",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "130",
+       "unit": "kg",
+       "reps": "3",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "130",
+       "unit": "kg",
+       "reps": "5",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "130",
+       "unit": "kg",
+       "reps": "3",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "站姿杠铃推举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "8",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "6",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "6",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "哑铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "双杠臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "14",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "14",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "10",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 1200,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.9",
+        "kcal": "210",
+        "workoutTime": "1200"
+       },
+       "heartRate": {
+        "avg": 142,
+        "max": 156,
+        "min": 111,
+        "duration": 1200
+       }
+      }
+     ],
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026102548501585,
+   "datestr": "2026-10-25",
+   "title": "步行",
+   "start": 1792901520000,
+   "end": 1792905904442,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 4384,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "6.38",
+        "calories": "336",
+        "workoutTime": "4384.442014874288",
+        "avgHeartRate": "114",
+        "maxHeartRate": "138",
+        "minHeartRate": "81"
+       },
+       "heartRate": {
+        "avg": 114,
+        "max": 138,
+        "min": 81,
+        "duration": 4384
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026102527425847,
+   "datestr": "2026-10-25",
+   "title": "骑行",
+   "start": 1792916880000,
+   "end": 1792921455310,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Cycling",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 4575,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "25.64",
+        "calories": "625",
+        "workoutTime": "4575.310426823197",
+        "avgHeartRate": "124",
+        "maxHeartRate": "146",
+        "minHeartRate": "88"
+       },
+       "heartRate": {
+        "avg": 124,
+        "max": 146,
+        "min": 88,
+        "duration": 4575
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026102637025651,
+   "datestr": "2026-10-26",
+   "title": "胸 + 三头",
+   "start": 1793014740000,
+   "end": 1793017319000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "37.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "52.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "6",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "5",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "5",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "4",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "14",
+       "unit": "kg",
+       "reps": "10",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "8",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "15",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7.5",
+       "dropSets": [
+        {
+         "weight": "10",
+         "unit": "kg",
+         "reps": "9"
+        },
+        {
+         "weight": "6.25",
+         "unit": "kg",
+         "reps": "11"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "10",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "17.5",
+          "unit": "kg",
+          "reps": "12"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "17.5",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "10",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "17.5",
+          "unit": "kg",
+          "reps": "12"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026102751754699,
+   "datestr": "2026-10-27",
+   "title": "背 + 二头",
+   "start": 1793100900000,
+   "end": 1793104070000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "6",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "8",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "8",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "65",
+       "unit": "kg",
+       "reps": "6",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "10",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "10",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "12",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "12",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "11",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "10",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "9",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "9"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "9"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026102825704772,
+   "datestr": "2026-10-28",
+   "title": "腿",
+   "start": 1793143800000,
+   "end": 1793147011000,
+   "trainColor": "#00a888",
+   "movements": [
+    {
+     "name": "杠铃深蹲",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "20",
+       "unit": "kg",
+       "reps": "10",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "5",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "3",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "102.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "102.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "102.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "102.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "罗马尼亚硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "6",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "92.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "92.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "92.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 2
+    },
+    {
+     "name": "腿举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "165",
+       "unit": "kg",
+       "reps": "10",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "165",
+       "unit": "kg",
+       "reps": "12",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "165",
+       "unit": "kg",
+       "reps": "11",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7.5",
+       "dropSets": [
+        {
+         "weight": "125",
+         "unit": "kg",
+         "reps": "9"
+        },
+        {
+         "weight": "80",
+         "unit": "kg",
+         "reps": "13"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿腿屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "13",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "15",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "12",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "腿弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "12",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ],
+   "heartRate": {
+    "avg": 118,
+    "max": 163,
+    "min": 81,
+    "duration": 3211
+   }
+  },
+  {
+   "localid": 2026102954873629,
+   "datestr": "2026-10-29",
+   "title": "跑步",
+   "start": 1793228820000,
+   "end": 1793230487000,
+   "trainColor": "#e76624",
+   "heartRate": {
+    "avg": 159,
+    "max": 175,
+    "min": 122,
+    "duration": 1667
+   },
+   "movements": [
+    {
+     "index": 1,
+     "name": "跑步",
+     "type": "",
+     "exetype": "cardio",
+     "cardio": true,
+     "recordPreset": "running",
+     "metrics": {
+      "distance": "4.96",
+      "pace": "5:36",
+      "workoutTime": "1667",
+      "kcal": "327",
+      "avgHeartRate": "159",
+      "maxHeartRate": "177"
+     },
+     "sets": []
+    }
+   ]
+  },
+  {
+   "localid": 2026103138649127,
+   "datestr": "2026-10-31",
+   "title": "全身",
+   "start": 1793412960000,
+   "end": 1793416649000,
+   "trainColor": "#9887ef",
+   "movements": [
+    {
+     "name": "硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "52.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "5",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "105",
+       "unit": "kg",
+       "reps": "2",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "132.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "132.5",
+       "unit": "kg",
+       "reps": "3",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "132.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 65,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "站姿杠铃推举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "6",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "8",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "8",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "哑铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "12",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "11",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "双杠臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "14",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "11",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "10",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 1200,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.9",
+        "kcal": "210",
+        "workoutTime": "1200"
+       },
+       "heartRate": {
+        "avg": 128,
+        "max": 144,
+        "min": 98,
+        "duration": 1200
+       }
+      }
+     ],
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026110196542789,
+   "datestr": "2026-11-01",
+   "title": "骑行",
+   "start": 1793522520000,
+   "end": 1793525156550,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Cycling",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 2636,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "15.84",
+        "calories": "360",
+        "workoutTime": "2636.550586434044",
+        "avgHeartRate": "130",
+        "maxHeartRate": "148",
+        "minHeartRate": "92"
+       },
+       "heartRate": {
+        "avg": 130,
+        "max": 148,
+        "min": 92,
+        "duration": 2636
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026110238229040,
+   "datestr": "2026-11-02",
+   "title": "胸 + 三头",
+   "start": 1793617500000,
+   "end": 1793620216000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "37.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "52.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "5",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "5",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "6",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "6",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "16",
+       "unit": "kg",
+       "reps": "10",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "8",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "14",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "14",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "12",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "26.25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "18.75",
+          "unit": "kg",
+          "reps": "12"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "26.25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "18.75",
+          "unit": "kg",
+          "reps": "13"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "26.25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "18.75",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026110395870447,
+   "datestr": "2026-11-03",
+   "title": "步行",
+   "start": 1793679060000,
+   "end": 1793682280213,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3220,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "4.48",
+        "calories": "246",
+        "workoutTime": "3220.2137142819006",
+        "avgHeartRate": "109",
+        "maxHeartRate": "129",
+        "minHeartRate": "75"
+       },
+       "heartRate": {
+        "avg": 109,
+        "max": 129,
+        "min": 75,
+        "duration": 3220
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026110310392462,
+   "datestr": "2026-11-03",
+   "title": "背 + 二头",
+   "start": 1793704140000,
+   "end": 1793707351000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "67.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "67.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "67.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "67.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 65,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "8",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "9",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "12.5",
+          "unit": "kg",
+          "reps": "9"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026110468743541,
+   "datestr": "2026-11-04",
+   "title": "腿",
+   "start": 1793749080000,
+   "end": 1793753050000,
+   "trainColor": "#00a888",
+   "movements": [
+    {
+     "name": "杠铃深蹲",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "20",
+       "unit": "kg",
+       "reps": "10",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "52.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "3",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "105",
+       "unit": "kg",
+       "reps": "5",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "105",
+       "unit": "kg",
+       "reps": "6",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "105",
+       "unit": "kg",
+       "reps": "5",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "105",
+       "unit": "kg",
+       "reps": "5",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "罗马尼亚硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "6",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "92.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "92.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "92.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 2
+    },
+    {
+     "name": "腿举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "170",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "170",
+       "unit": "kg",
+       "reps": "12",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "170",
+       "unit": "kg",
+       "reps": "10",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7.5",
+       "dropSets": [
+        {
+         "weight": "130",
+         "unit": "kg",
+         "reps": "8"
+        },
+        {
+         "weight": "85",
+         "unit": "kg",
+         "reps": "10"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿腿屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "腿弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 4,
+       "done": false,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 900,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.17",
+        "kcal": "157",
+        "workoutTime": "900"
+       },
+       "heartRate": {
+        "avg": 135,
+        "max": 150,
+        "min": 97,
+        "duration": 900
+       }
+      }
+     ],
+     "index": 6
+    }
+   ],
+   "heartRate": {
+    "avg": 118,
+    "max": 160,
+    "min": 87,
+    "duration": 3970
+   }
+  },
+  {
+   "localid": 2026110567984293,
+   "datestr": "2026-11-05",
+   "title": "跑步",
+   "start": 1793834580000,
+   "end": 1793836159000,
+   "trainColor": "#e76624",
+   "heartRate": {
+    "avg": 151,
+    "max": 167,
+    "min": 113,
+    "duration": 1579
+   },
+   "movements": [
+    {
+     "index": 1,
+     "name": "跑步",
+     "type": "",
+     "exetype": "cardio",
+     "cardio": true,
+     "recordPreset": "running",
+     "metrics": {
+      "distance": "4.46",
+      "pace": "5:54",
+      "workoutTime": "1579",
+      "kcal": "294",
+      "avgHeartRate": "151",
+      "maxHeartRate": "164"
+     },
+     "sets": []
+    }
+   ]
+  },
+  {
+   "localid": 2026110624234093,
+   "datestr": "2026-11-06",
+   "title": "肩 + 手臂",
+   "start": 1793965020000,
+   "end": 1793968173000,
+   "trainColor": "#d28e05",
+   "movements": [
+    {
+     "name": "哑铃推肩",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12",
+       "unit": "kg",
+       "reps": "12",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 1
+    },
+    {
+     "name": "侧平举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "12",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "15",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "13",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "14",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "9",
+       "dropSets": [
+        {
+         "weight": "8",
+         "unit": "kg",
+         "reps": "9"
+        },
+        {
+         "weight": "5",
+         "unit": "kg",
+         "reps": "14"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "面拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "23.75",
+       "unit": "kg",
+       "reps": "14",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "23.75",
+       "unit": "kg",
+       "reps": "15",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "23.75",
+       "unit": "kg",
+       "reps": "11",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "31.25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "31.25",
+       "unit": "kg",
+       "reps": "10",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "31.25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "绳索臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "21.25",
+       "unit": "kg",
+       "reps": "14",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "21.25",
+       "unit": "kg",
+       "reps": "13",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "21.25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026110780118878,
+   "datestr": "2026-11-07",
+   "title": "全身",
+   "start": 1794016920000,
+   "end": 1794020807000,
+   "trainColor": "#9887ef",
+   "movements": [
+    {
+     "name": "硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "8",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "5",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "107.5",
+       "unit": "kg",
+       "reps": "2",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "135",
+       "unit": "kg",
+       "reps": "4",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "135",
+       "unit": "kg",
+       "reps": "3",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "135",
+       "unit": "kg",
+       "reps": "4",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "站姿杠铃推举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "7",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "6",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "6",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "哑铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "12",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "11",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "11",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "双杠臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "10",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "11",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "13",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 1200,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.9",
+        "kcal": "210",
+        "workoutTime": "1200"
+       },
+       "heartRate": {
+        "avg": 140,
+        "max": 157,
+        "min": 106,
+        "duration": 1200
+       }
+      }
+     ],
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026110899533680,
+   "datestr": "2026-11-08",
+   "title": "骑行",
+   "start": 1794127500000,
+   "end": 1794130662710,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Cycling",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3162,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "18.34",
+        "calories": "432",
+        "workoutTime": "3162.710203321883",
+        "avgHeartRate": "122",
+        "maxHeartRate": "146",
+        "minHeartRate": "89"
+       },
+       "heartRate": {
+        "avg": 122,
+        "max": 146,
+        "min": 89,
+        "duration": 3162
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026110964049014,
+   "datestr": "2026-11-09",
+   "title": "胸 + 三头",
+   "start": 1794224220000,
+   "end": 1794226981000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "37.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "52.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "7",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "7",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "7",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "75",
+       "unit": "kg",
+       "reps": "4",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "16",
+       "unit": "kg",
+       "reps": "10",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "8",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "9",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "9",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "12",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "13",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "15",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7.5",
+       "dropSets": [
+        {
+         "weight": "10",
+         "unit": "kg",
+         "reps": "8"
+        },
+        {
+         "weight": "7.5",
+         "unit": "kg",
+         "reps": "11"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "26.25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "18.75",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "26.25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "18.75",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "26.25",
+       "unit": "kg",
+       "reps": "10",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "18.75",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026111079094939,
+   "datestr": "2026-11-10",
+   "title": "背 + 二头",
+   "start": 1794308580000,
+   "end": 1794311739000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "6",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "8",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "6",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "7",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "9",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "13.75",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "13.75",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "9",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "13.75",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026111240047475,
+   "datestr": "2026-11-12",
+   "title": "跑步",
+   "start": 1794439680000,
+   "end": 1794441600000,
+   "trainColor": "#e76624",
+   "heartRate": {
+    "avg": 152,
+    "max": 171,
+    "min": 120,
+    "duration": 1920
+   },
+   "movements": [
+    {
+     "index": 1,
+     "name": "跑步",
+     "type": "",
+     "exetype": "cardio",
+     "cardio": true,
+     "recordPreset": "running",
+     "metrics": {
+      "distance": "5.28",
+      "pace": "6:03",
+      "workoutTime": "1920",
+      "kcal": "348",
+      "avgHeartRate": "152",
+      "maxHeartRate": "169"
+     },
+     "sets": []
+    }
+   ]
+  },
+  {
+   "localid": 2026111330672843,
+   "datestr": "2026-11-13",
+   "title": "肩 + 手臂",
+   "start": 1794569700000,
+   "end": 1794572698000,
+   "trainColor": "#d28e05",
+   "movements": [
+    {
+     "name": "哑铃推肩",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12",
+       "unit": "kg",
+       "reps": "12",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "8",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 1
+    },
+    {
+     "name": "侧平举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "15",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "14",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "13",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "13",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7",
+       "dropSets": [
+        {
+         "weight": "19",
+         "unit": "lb",
+         "reps": "9"
+        },
+        {
+         "weight": "12",
+         "unit": "lb",
+         "reps": "10"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "面拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "23.75",
+       "unit": "kg",
+       "reps": "14",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "23.75",
+       "unit": "kg",
+       "reps": "15",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "23.75",
+       "unit": "kg",
+       "reps": "15",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "31.25",
+       "unit": "kg",
+       "reps": "10",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "31.25",
+       "unit": "kg",
+       "reps": "12",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "31.25",
+       "unit": "kg",
+       "reps": "9",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "绳索臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "21.25",
+       "unit": "kg",
+       "reps": "13",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "21.25",
+       "unit": "kg",
+       "reps": "14",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "21.25",
+       "unit": "kg",
+       "reps": "14",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026111413997975,
+   "datestr": "2026-11-14",
+   "title": "全身",
+   "start": 1794622500000,
+   "end": 1794626148000,
+   "trainColor": "#9887ef",
+   "movements": [
+    {
+     "name": "硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "8",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "82.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "110",
+       "unit": "kg",
+       "reps": "2",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "137.5",
+       "unit": "kg",
+       "reps": "3",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "137.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "137.5",
+       "unit": "kg",
+       "reps": "3",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "站姿杠铃推举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "哑铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "10",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "10",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "11",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "双杠臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "14",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "12",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "9",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 1200,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.9",
+        "kcal": "210",
+        "workoutTime": "1200"
+       },
+       "heartRate": {
+        "avg": 130,
+        "max": 145,
+        "min": 100,
+        "duration": 1200
+       }
+      }
+     ],
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026111617582311,
+   "datestr": "2026-11-16",
+   "title": "胸 + 三头",
+   "start": 1794828780000,
+   "end": 1794831462000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "5",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "77.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "16",
+       "unit": "kg",
+       "reps": "10",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "10",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "8",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "7",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "14",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "15",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "13.75",
+       "unit": "kg",
+       "reps": "13",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "9",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "12"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "13"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "9",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "13"
+         }
+        }
+       ]
+      },
+      {
+       "index": 4,
+       "done": false,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026111766575472,
+   "datestr": "2026-11-17",
+   "title": "背 + 二头",
+   "start": 1794914760000,
+   "end": 1794917819000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "5",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "6",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "6",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "8",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "7",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "10",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "12",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "10",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "9",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "13.75",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "13.75",
+          "unit": "kg",
+          "reps": "9"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "13.75",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026111859440336,
+   "datestr": "2026-11-18",
+   "title": "腿",
+   "start": 1794958080000,
+   "end": 1794962221000,
+   "trainColor": "#00a888",
+   "movements": [
+    {
+     "name": "杠铃深蹲",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "5",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "3",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "107.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "107.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "107.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "107.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "罗马尼亚硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "95",
+       "unit": "kg",
+       "reps": "8",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "95",
+       "unit": "kg",
+       "reps": "8",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "95",
+       "unit": "kg",
+       "reps": "9",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 2
+    },
+    {
+     "name": "腿举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "175",
+       "unit": "kg",
+       "reps": "11",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "175",
+       "unit": "kg",
+       "reps": "11",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "175",
+       "unit": "kg",
+       "reps": "11",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7.5",
+       "dropSets": [
+        {
+         "weight": "130",
+         "unit": "kg",
+         "reps": "10"
+        },
+        {
+         "weight": "90",
+         "unit": "kg",
+         "reps": "13"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿腿屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "12",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "13",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "14",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "腿弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "42.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 900,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.17",
+        "kcal": "157",
+        "workoutTime": "900"
+       },
+       "heartRate": {
+        "avg": 137,
+        "max": 153,
+        "min": 104,
+        "duration": 900
+       }
+      }
+     ],
+     "index": 6
+    }
+   ],
+   "heartRate": {
+    "avg": 118,
+    "max": 158,
+    "min": 85,
+    "duration": 4141
+   }
+  },
+  {
+   "localid": 2026111924357710,
+   "datestr": "2026-11-19",
+   "title": "跑步",
+   "start": 1795043700000,
+   "end": 1795045663000,
+   "trainColor": "#e76624",
+   "heartRate": {
+    "avg": 153,
+    "max": 171,
+    "min": 120,
+    "duration": 1963
+   },
+   "movements": [
+    {
+     "index": 1,
+     "name": "跑步",
+     "type": "",
+     "exetype": "cardio",
+     "cardio": true,
+     "recordPreset": "running",
+     "metrics": {
+      "distance": "5.34",
+      "pace": "6:07",
+      "workoutTime": "1963",
+      "kcal": "352",
+      "avgHeartRate": "153",
+      "maxHeartRate": "172"
+     },
+     "sets": []
+    }
+   ]
+  },
+  {
+   "localid": 2026112071607096,
+   "datestr": "2026-11-20",
+   "title": "肩 + 手臂",
+   "start": 1795173000000,
+   "end": 1795176173000,
+   "trainColor": "#d28e05",
+   "movements": [
+    {
+     "name": "哑铃推肩",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12",
+       "unit": "kg",
+       "reps": "12",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "8",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 1
+    },
+    {
+     "name": "侧平举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "15",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "12",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "12",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "14",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7.5",
+       "dropSets": [
+        {
+         "weight": "8",
+         "unit": "kg",
+         "reps": "10"
+        },
+        {
+         "weight": "6",
+         "unit": "kg",
+         "reps": "10"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "面拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "14",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "13",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "绳索臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026112120840543,
+   "datestr": "2026-11-21",
+   "title": "全身",
+   "start": 1795226520000,
+   "end": 1795230317000,
+   "trainColor": "#9887ef",
+   "movements": [
+    {
+     "name": "硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "8",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "85",
+       "unit": "kg",
+       "reps": "5",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "112.5",
+       "unit": "kg",
+       "reps": "2",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "140",
+       "unit": "kg",
+       "reps": "3",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "140",
+       "unit": "kg",
+       "reps": "5",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "140",
+       "unit": "kg",
+       "reps": "5",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "站姿杠铃推举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "47.5",
+       "unit": "kg",
+       "reps": "7",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "哑铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "12",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "11",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32",
+       "unit": "kg",
+       "reps": "11",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "双杠臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "13",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "12",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "0",
+       "unit": "kg",
+       "reps": "12",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 1200,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.9",
+        "kcal": "210",
+        "workoutTime": "1200"
+       },
+       "heartRate": {
+        "avg": 131,
+        "max": 147,
+        "min": 93,
+        "duration": 1200
+       }
+      }
+     ],
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026112244450205,
+   "datestr": "2026-11-22",
+   "title": "骑行",
+   "start": 1795334640000,
+   "end": 1795337610718,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Cycling",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 2970,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "15.12",
+        "calories": "405",
+        "workoutTime": "2970.7182574623153",
+        "avgHeartRate": "126",
+        "maxHeartRate": "146",
+        "minHeartRate": "96"
+       },
+       "heartRate": {
+        "avg": 126,
+        "max": 146,
+        "min": 96,
+        "duration": 2970
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026112376361636,
+   "datestr": "2026-11-23",
+   "title": "胸 + 三头",
+   "start": 1795432620000,
+   "end": 1795435484000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "5",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "5",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "6",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "5",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "4",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "16",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "9",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "8",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "26",
+       "unit": "kg",
+       "reps": "9",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "15",
+       "unit": "kg",
+       "reps": "15",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "15",
+       "unit": "kg",
+       "reps": "14",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "15",
+       "unit": "kg",
+       "reps": "13",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "9",
+       "dropSets": [
+        {
+         "weight": "11.25",
+         "unit": "kg",
+         "reps": "8"
+        },
+        {
+         "weight": "7.5",
+         "unit": "kg",
+         "reps": "10"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026112495664617,
+   "datestr": "2026-11-24",
+   "title": "背 + 二头",
+   "start": 1795519020000,
+   "end": 1795522102000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "8",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "7",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "6",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "7",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "5",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "8",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "8",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "8",
+       "time": 62,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "70",
+       "unit": "kg",
+       "reps": "6",
+       "time": 55,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "10",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "10",
+       "time": 50,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 65,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "15",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "15",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "15",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026112552742652,
+   "datestr": "2026-11-25",
+   "title": "腿",
+   "start": 1795561620000,
+   "end": 1795564851000,
+   "trainColor": "#00a888",
+   "movements": [
+    {
+     "name": "杠铃深蹲",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "5",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "82.5",
+       "unit": "kg",
+       "reps": "3",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "110",
+       "unit": "kg",
+       "reps": "6",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "110",
+       "unit": "kg",
+       "reps": "5",
+       "time": 39,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "110",
+       "unit": "kg",
+       "reps": "6",
+       "time": 66,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "110",
+       "unit": "kg",
+       "reps": "6",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "罗马尼亚硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "57.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "97.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "97.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "97.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 2
+    },
+    {
+     "name": "腿举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "180",
+       "unit": "kg",
+       "reps": "12",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "180",
+       "unit": "kg",
+       "reps": "12",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "180",
+       "unit": "kg",
+       "reps": "10",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "8",
+       "dropSets": [
+        {
+         "weight": "135",
+         "unit": "kg",
+         "reps": "9"
+        },
+        {
+         "weight": "90",
+         "unit": "kg",
+         "reps": "12"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿腿屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "13",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "13",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "13",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "腿弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "11",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "10",
+       "time": 70,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ],
+   "heartRate": {
+    "avg": 118,
+    "max": 158,
+    "min": 83,
+    "duration": 3231
+   }
+  },
+  {
+   "localid": 2026112611278678,
+   "datestr": "2026-11-26",
+   "title": "跑步",
+   "start": 1795649400000,
+   "end": 1795651035000,
+   "trainColor": "#e76624",
+   "heartRate": {
+    "avg": 153,
+    "max": 170,
+    "min": 117,
+    "duration": 1635
+   },
+   "movements": [
+    {
+     "index": 1,
+     "name": "跑步",
+     "type": "",
+     "exetype": "cardio",
+     "cardio": true,
+     "recordPreset": "running",
+     "metrics": {
+      "distance": "4.26",
+      "pace": "6:23",
+      "workoutTime": "1635",
+      "kcal": "281",
+      "avgHeartRate": "153",
+      "maxHeartRate": "171"
+     },
+     "sets": []
+    }
+   ]
+  },
+  {
+   "localid": 2026112722344652,
+   "datestr": "2026-11-27",
+   "title": "肩 + 手臂",
+   "start": 1795777200000,
+   "end": 1795780428000,
+   "trainColor": "#d28e05",
+   "movements": [
+    {
+     "name": "哑铃推肩",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "12",
+       "unit": "kg",
+       "reps": "12",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "9",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "10",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "24",
+       "unit": "kg",
+       "reps": "8",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 1
+    },
+    {
+     "name": "侧平举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "12",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "12",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "14",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "25",
+       "unit": "lb",
+       "reps": "13",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "8.5",
+       "dropSets": [
+        {
+         "weight": "19",
+         "unit": "lb",
+         "reps": "8"
+        },
+        {
+         "weight": "12",
+         "unit": "lb",
+         "reps": "14"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "面拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "13",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "15",
+       "time": 38,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "13",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "绳索臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 36,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "14",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "15",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026112944927720,
+   "datestr": "2026-11-29",
+   "title": "步行",
+   "start": 1795925220000,
+   "end": 1795928902058,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3682,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "5.26",
+        "calories": "282",
+        "workoutTime": "3682.0585869669976",
+        "avgHeartRate": "115",
+        "maxHeartRate": "139",
+        "minHeartRate": "80"
+       },
+       "heartRate": {
+        "avg": 115,
+        "max": 139,
+        "min": 80,
+        "duration": 3682
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026112972344505,
+   "datestr": "2026-11-29",
+   "title": "骑行",
+   "start": 1795941240000,
+   "end": 1795943705918,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Cycling",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 2465,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "14.63",
+        "calories": "337",
+        "workoutTime": "2465.91832624238",
+        "avgHeartRate": "122",
+        "maxHeartRate": "140",
+        "minHeartRate": "86"
+       },
+       "heartRate": {
+        "avg": 122,
+        "max": 140,
+        "min": 86,
+        "duration": 2465
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 2026113016389021,
+   "datestr": "2026-11-30",
+   "title": "胸 + 三头",
+   "start": 1796037540000,
+   "end": 1796040229000,
+   "trainColor": "#e24d8b",
+   "movements": [
+    {
+     "name": "杠铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "27.5",
+       "unit": "kg",
+       "reps": "12",
+       "time": 58,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 35,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "5",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "6",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "6",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "7",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "80",
+       "unit": "kg",
+       "reps": "4",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "16",
+       "unit": "kg",
+       "reps": "10",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "28",
+       "unit": "kg",
+       "reps": "8",
+       "time": 47,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "28",
+       "unit": "kg",
+       "reps": "9",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "28",
+       "unit": "kg",
+       "reps": "8",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "绳索十字夹胸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "15",
+       "unit": "kg",
+       "reps": "15",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "15",
+       "unit": "kg",
+       "reps": "15",
+       "time": 49,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "15",
+       "unit": "kg",
+       "reps": "15",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "直杆绳索下压",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "28.75",
+       "unit": "kg",
+       "reps": "11",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "13"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "28.75",
+       "unit": "kg",
+       "reps": "10",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "9",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "11"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "28.75",
+       "unit": "kg",
+       "reps": "12",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "绳索臂屈伸",
+         "set": {
+          "done": true,
+          "weight": "20",
+          "unit": "kg",
+          "reps": "13"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    }
+   ]
+  },
+  {
+   "localid": 2026120185664755,
+   "datestr": "2026-12-01",
+   "title": "背 + 二头",
+   "start": 1796123880000,
+   "end": 1796127067000,
+   "trainColor": "#338ced",
+   "movements": [
+    {
+     "name": "引体向上",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "7",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "6",
+       "time": 63,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "7",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "6",
+       "time": 43,
+       "timeLabel": "",
+       "selfWeight": true,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "杠铃划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "5",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 64,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "72.5",
+       "unit": "kg",
+       "reps": "8",
+       "time": 42,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 2
+    },
+    {
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 57,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "12",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "11",
+       "time": 41,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "12",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "10",
+       "time": 46,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "9",
+       "time": 44,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "杠铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 56,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "15",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "8",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "15",
+          "unit": "kg",
+          "reps": "10"
+         }
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "32.5",
+       "unit": "kg",
+       "reps": "9",
+       "time": 45,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "superset",
+       "rpe": "7.5",
+       "items": [
+        {
+         "name": "锤式弯举",
+         "set": {
+          "done": true,
+          "weight": "15",
+          "unit": "kg",
+          "reps": "9"
+         }
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    }
+   ]
+  },
+  {
+   "localid": 2026120265122112,
+   "datestr": "2026-12-02",
+   "title": "腿",
+   "start": 1796167560000,
+   "end": 1796171743000,
+   "trainColor": "#00a888",
+   "movements": [
+    {
+     "name": "杠铃深蹲",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "22.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "55",
+       "unit": "kg",
+       "reps": "5",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "85",
+       "unit": "kg",
+       "reps": "3",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "112.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 48,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8"
+      },
+      {
+       "index": 5,
+       "done": true,
+       "weight": "112.5",
+       "unit": "kg",
+       "reps": "6",
+       "time": 54,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 6,
+       "done": true,
+       "weight": "112.5",
+       "unit": "kg",
+       "reps": "5",
+       "time": 68,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 7,
+       "done": true,
+       "weight": "112.5",
+       "unit": "kg",
+       "reps": "4",
+       "time": 65,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      }
+     ],
+     "difficulty": 4,
+     "restTime": 120,
+     "index": 1
+    },
+    {
+     "name": "罗马尼亚硬拉",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "60",
+       "unit": "kg",
+       "reps": "6",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "warmup",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "9",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "10",
+       "time": 51,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "8.5"
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "100",
+       "unit": "kg",
+       "reps": "7",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      }
+     ],
+     "difficulty": 3,
+     "restTime": 120,
+     "index": 2
+    },
+    {
+     "name": "腿举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "185",
+       "unit": "kg",
+       "reps": "11",
+       "time": 59,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "185",
+       "unit": "kg",
+       "reps": "11",
+       "time": 53,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "185",
+       "unit": "kg",
+       "reps": "10",
+       "time": 69,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "dropset",
+       "rpe": "7",
+       "dropSets": [
+        {
+         "weight": "140",
+         "unit": "kg",
+         "reps": "10"
+        },
+        {
+         "weight": "90",
+         "unit": "kg",
+         "reps": "13"
+        }
+       ]
+      }
+     ],
+     "restTime": 90,
+     "index": 3
+    },
+    {
+     "name": "坐姿腿屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "15",
+       "time": 61,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "12",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "50",
+       "unit": "kg",
+       "reps": "12",
+       "time": 67,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 4
+    },
+    {
+     "name": "腿弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "12",
+       "time": 40,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "12",
+       "time": 52,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "9"
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "45",
+       "unit": "kg",
+       "reps": "10",
+       "time": 37,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "7.5"
+      }
+     ],
+     "restTime": 90,
+     "index": 5
+    },
+    {
+     "name": "椭圆机",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 900,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.17",
+        "kcal": "157",
+        "workoutTime": "900"
+       },
+       "heartRate": {
+        "avg": 137,
+        "max": 149,
+        "min": 102,
+        "duration": 900
+       }
+      }
+     ],
+     "index": 6
+    }
+   ],
+   "heartRate": {
+    "avg": 118,
+    "max": 161,
+    "min": 85,
+    "duration": 4183
+   }
+  }
+ ]
+}
