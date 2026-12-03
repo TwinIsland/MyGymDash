@@ -31,6 +31,10 @@ export function theme() {
 
 export const hasECharts = () => typeof window.echarts !== 'undefined';
 
+// Render settings. The PDF report switches to SVG (vector output in the PDF), no animation, no zoom UI.
+const CFG = { renderer: 'canvas', animation: true, print: false };
+export function configure(opts = {}) { Object.assign(CFG, opts); T = null; }
+
 const instances = new Map();
 const ro = typeof ResizeObserver !== 'undefined'
   ? new ResizeObserver((entries) => entries.forEach((e) => instances.get(e.target)?.resize()))
@@ -48,9 +52,12 @@ export function mount(el, option) {
   if (inst && inst.getDom() !== el) inst = null;
   if (!inst) {
     el.innerHTML = '';
-    inst = window.echarts.init(el, null, { renderer: 'canvas' });
+    inst = window.echarts.init(el, null, { renderer: CFG.renderer });
     instances.set(el, inst);
     ro?.observe(el);
+  }
+  if (CFG.print) {
+    option = { ...option, dataZoom: [], tooltip: { show: false } };
   }
   inst.setOption(option, true);
   return inst;
@@ -67,7 +74,7 @@ const reduceMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)
 function base(t) {
   return {
     backgroundColor: 'transparent',
-    animation: !reduceMotion(),
+    animation: CFG.animation && !reduceMotion(),
     animationDuration: 450,
     animationEasing: 'cubicOut',
     animationDurationUpdate: 300,
@@ -350,7 +357,7 @@ export function bodyOption(b, { compact }) {
   const series = [];
   if (hasW) {
     series.push({ name: '每日体重', type: 'scatter', yAxisIndex: 0, data: b.weights.map((r) => [r.datestr, +r.value.toFixed(2)]), symbol: 'rect', symbolSize: 4, itemStyle: { color: t.text2, opacity: 0.45 }, z: 2 });
-    series.push({ name: '7 日均值', type: 'line', yAxisIndex: 0, data: b.ma.map((r) => [r.datestr, r.value === null ? null : +r.value.toFixed(2)]), symbol: 'none', smooth: 0.3, lineStyle: { color: t.gold, width: 2 }, z: 3 });
+    series.push({ name: '7 日均值', type: 'line', yAxisIndex: 0, data: b.ma.map((r) => [r.datestr, r.value === null ? null : +r.value.toFixed(2)]), symbol: 'none', smooth: 0.3, lineStyle: { color: t.gold, width: 2 }, itemStyle: { color: t.gold }, z: 3 });
   }
   if (hasF) {
     series.push({ name: '体脂率', type: 'line', yAxisIndex: hasW ? 1 : 0, data: b.fats.map((r) => [r.datestr, +r.value.toFixed(2)]), symbol: 'rect', symbolSize: 4, lineStyle: { color: t.jade, width: 1.5 }, itemStyle: { color: t.jade }, z: 3 });

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MyGymDash">
+  <!-- Hand-written mark: octagonal barbell plate + rising trend line, square frame (Radix gold, dark). -->
+  <rect x="1" y="1" width="62" height="62" fill="#111110" stroke="#978365" stroke-width="2"/>
+  <polygon points="36.9,45.4 29.4,52.9 18.6,52.9 11.1,45.4 11.1,34.6 18.6,27.1 29.4,27.1 36.9,34.6" fill="none" stroke="#978365" stroke-width="3"/>
+  <polygon points="30.9,42.9 26.9,46.9 21.1,46.9 17.1,42.9 17.1,37.1 21.1,33.1 26.9,33.1 30.9,37.1" fill="none" stroke="#696256" stroke-width="1.5"/>
+  <polyline points="24,40 34,44 51,23.5" fill="none" stroke="#111110" stroke-width="6.5" stroke-linejoin="miter"/>
+  <polyline points="24,40 34,44 51,23.5" fill="none" stroke="#e8e2d9" stroke-width="2.5" stroke-linejoin="miter"/>
+  <rect x="21" y="37" width="6" height="6" fill="#e8e2d9"/>
+  <polygon points="54.8,18.9 53.0,29.0 45.2,22.7" fill="#e8e2d9"/>
+</svg>

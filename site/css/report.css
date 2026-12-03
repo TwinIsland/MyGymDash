@@ -1,0 +1,124 @@
+/* MyGymDash report — print/PDF layout (A4 portrait, 12 mm margins → 186 mm content width).
+ * Light counterpart of the dashboard: Radix Colors v3 LIGHT scales (sand / gold / jade / tomato),
+ * same token names as css/style.css so charts.js picks them up unchanged. Square corners throughout.
+ * The sheet has a fixed width in mm and no media-query breakpoints, so the screen preview and the
+ * printed page share one layout (charts are rendered once, as SVG, at the printed size).
+ */
+:root {
+  color-scheme: light;
+  --sand-1: #fdfdfc; --sand-2: #f9f9f8; --sand-3: #f1f0ef; --sand-4: #e9e8e6; --sand-5: #e2e1de; --sand-6: #dad9d6;
+  --sand-7: #cfceca; --sand-8: #bcbbb5; --sand-9: #8d8d86; --sand-10: #82827c; --sand-11: #63635e; --sand-12: #21201c;
+  --gold-3: #f2f0e7; --gold-4: #eae6db; --gold-5: #e1dccf; --gold-6: #d8d0bf; --gold-7: #cbc0aa; --gold-8: #b9a88d;
+  --gold-9: #978365; --gold-10: #8c7a5e; --gold-11: #71624b; --gold-12: #3b352b;
+  --jade-3: #e6f7ed; --jade-9: #29a383; --jade-11: #208368;
+  --tomato-11: #d13415;
+  --c-1: #29a383; --c-2: #2870bd; --c-3: #ac4d39; --c-4: #92549c; --c-5: #00a2c7; --c-6: #b0436e; --c-7: #7d66d9;
+
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --ink: var(--sand-12); --ink-2: var(--sand-11); --line: var(--sand-6); --line-soft: var(--sand-4);
+  --content-w: 186mm;
+}
+* { box-sizing: border-box; border-radius: 0 !important; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: #2a2a28; font-size: 9.5pt; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+small { font-size: .62em; color: var(--ink-2); margin-left: 2px; font-weight: 500; }
+
+/* ---------- screen toolbar ---------- */
+.toolbar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 16px; background: #111110; border-bottom: 1px solid #3b3a37; color: #eeeeec; font-size: 13px; }
+.tb-back { color: #cbb99f; text-decoration: none; }
+.tb-back:hover { color: #e8e2d9; }
+.seg { display: inline-flex; border: 1px solid #494844; }
+.seg button { font: 500 12px var(--mono); background: transparent; color: #b5b3ad; border: 0; padding: 6px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid #494844; }
+.seg button[aria-pressed="true"] { background: #e8e2d9; color: #111110; }
+.tb-print { margin-left: auto; font: 600 13px var(--font); background: #978365; color: #111110; border: 1px solid #978365; padding: 7px 16px; cursor: pointer; letter-spacing: .02em; }
+.tb-print:hover:not(:disabled) { background: #cbb99f; }
+.tb-print:disabled { opacity: .5; cursor: progress; }
+.tb-hint { flex-basis: 100%; margin: 0; color: #b5b3ad; font-size: 12px; }
+
+/* ---------- sheet ---------- */
+.stage { padding: 24px 16px 48px; overflow: hidden; }
+.stage-inner { transform-origin: top left; width: max-content; margin: 0 auto; }
+.stage.scaled .stage-inner { margin: 0; }
+.sheet { width: calc(var(--content-w) + 24mm); margin: 0 auto; padding: 14mm 12mm; background: var(--sand-1); box-shadow: 0 16px 48px rgba(0,0,0,.45); }
+.stage.scaled .sheet { margin: 0; }
+
+.r-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.r-brand { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: .01em; font-size: 10.5pt; }
+.brand-logo { width: 22px; height: 22px; display: block; }
+.r-meta { font: 8pt var(--mono); color: var(--ink-2); text-align: right; }
+.r-meta .sample { display: inline-block; margin-left: 8px; padding: 1px 6px; border: 1px solid var(--tomato-11); color: var(--tomato-11); font-family: var(--font); font-weight: 600; }
+.r-title { font-size: 20pt; font-weight: 700; letter-spacing: -.01em; margin: 14px 0 2px; }
+.r-title span { font-size: 11pt; font-weight: 500; color: var(--gold-11); margin-left: 6px; letter-spacing: .04em; }
+.r-range { color: var(--ink-2); margin: 0 0 12px; font-size: 9pt; }
+
+.sec { margin-top: 18px; break-inside: avoid; page-break-inside: avoid; }
+.sec.flow { break-inside: auto; page-break-inside: auto; }
+.sec-h { display: flex; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 4px; margin-bottom: 10px; break-after: avoid; page-break-after: avoid; }
+.sec-h h2 { font-size: 11pt; font-weight: 700; margin: 0; }
+.sec-h .eyebrow { font: 600 7.5pt var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-11); }
+.sec-h .note { margin-left: auto; color: var(--ink-2); font-size: 8pt; }
+.empty { color: var(--ink-2); border: 1px dashed var(--line); padding: 10px 12px; font-size: 9pt; }
+
+/* KPI grid */
+.kpis { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.kpi { padding: 8px 10px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-width: 0; }
+.kpi .l { font-size: 8pt; color: var(--ink-2); }
+.kpi .row { display: flex; flex-wrap: nowrap; align-items: flex-end; justify-content: space-between; gap: 6px; }
+.kpi .v { white-space: nowrap; font: 600 15pt var(--mono); letter-spacing: -.02em; line-height: 1.2; }
+.kpi .d { font: 8pt var(--mono); margin-top: 2px; color: var(--ink-2); }
+.kpi svg { display: block; }
+.delta-good { color: var(--jade-11); }
+.delta-bad { color: var(--tomato-11); }
+.delta-flat { color: var(--ink-2); }
+
+.strip { display: flex; flex-wrap: wrap; gap: 0; border: 1px solid var(--line); margin-bottom: 8px; }
+.strip .s { flex: 1 1 0; padding: 6px 10px; min-width: 0; }
+.strip .s + .s { border-left: 1px solid var(--line); }
+.strip .l { font-size: 7.5pt; color: var(--ink-2); }
+.strip .v { font: 600 11.5pt var(--mono); }
+.strip .x { font: 7.5pt var(--mono); color: var(--ink-2); }
+
+.chart { width: 100%; break-inside: avoid; page-break-inside: avoid; }
+.grid2, .grid3, .strip, .kpis, .musc { break-inside: avoid; page-break-inside: avoid; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.cell { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 6px 8px; min-width: 0; break-inside: avoid; }
+.cell .h { display: flex; justify-content: space-between; font-size: 8pt; color: var(--ink-2); }
+.cell .v { font: 600 11pt var(--mono); }
+.cell .chart { height: 70px; }
+
+table.t { width: 100%; border-collapse: collapse; font-size: 8.5pt; }
+table.t th { text-align: left; font: 600 7.5pt var(--font); color: var(--ink-2); letter-spacing: .04em; border-bottom: 1px solid var(--ink); padding: 4px 6px; white-space: nowrap; }
+table.t td { border-bottom: 1px solid var(--line-soft); padding: 4px 6px; vertical-align: top; }
+table.t tr { break-inside: avoid; page-break-inside: avoid; }
+table.t thead { display: table-header-group; }
+table.t .r { text-align: right; white-space: nowrap; }
+table.t .n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.t .mv { color: var(--ink-2); font-size: 8pt; }
+table.t .mv b { color: var(--ink); font-weight: 500; }
+.bar { display: inline-block; width: 3px; height: 10px; margin-right: 6px; vertical-align: -1px; }
+.hbar { display: block; height: 6px; background: var(--sand-3); }
+.hbar i { display: block; height: 100%; }
+
+.musc { display: grid; grid-template-columns: 52% 1fr; gap: 12px; align-items: start; }
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.figs figure { margin: 0; text-align: center; }
+.figs svg { width: 100%; height: auto; max-height: 230px; --muscle-idle: var(--sand-4); }
+.figs figcaption { font: 7pt var(--mono); color: var(--ink-2); letter-spacing: .1em; }
+
+.r-foot { margin-top: 20px; padding-top: 6px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 7.5pt; }
+.r-foot p { margin: 0 0 2px; }
+
+/* ---------- print ---------- */
+@page { size: A4 portrait; margin: 12mm 12mm 14mm; }
+@page { @bottom-right { content: counter(page) " / " counter(pages); font: 7.5pt "JetBrains Mono", monospace; color: #63635e; } }
+@media print {
+  body { background: #fff; }
+  .toolbar { display: none !important; }
+  .stage { padding: 0; }
+  .stage-inner { transform: none !important; height: auto !important; }
+  .sheet { width: var(--content-w); margin: 0; padding: 0; box-shadow: none; background: #fff; }
+}

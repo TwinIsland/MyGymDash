@@ -3,7 +3,7 @@
 import { normalizeTrains, normalizeBody, DataError } from './adapter.js';
 import { loadExerciseMap } from './exercise-map.js';
 import {
-  dateInTZ, periodWindow, lastWeeks, addDays, weekStart, pctChange, linearRegression, daysBetween, mean,
+  dateInTZ, periodWindow, lastWeeks, addDays, weekStart, pctChange, linearRegression, daysBetween, mean, weeksInRange,
 } from './metrics.js';
 import {
   enrich, weekly, periodTotals, liftSeries, liftStats, cardioRecords, efficiency, bodySeries,
@@ -153,6 +153,7 @@ async function main() {
   });
 
   renderHead();
+  renderAchievements();
   renderTrends();
   renderCalendar();
   renderSessions();
@@ -165,6 +166,7 @@ function renderTrends() {
   S.firstTrain = S.sessions[0]?.datestr || S.first;
   S.win = periodWindow(S.period, S.today, S.first);
   $('#periodSeg').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.p === S.period)));
+  $('#exportPdf').href = `report.html?period=${S.period}${DEMO ? '&demo=1' : ''}`;
   renderKpis();
   renderVolume();
   renderLifts();
@@ -215,6 +217,48 @@ function renderKpis() {
       ${x.sub ? `<div class="kpi-sub">${x.sub}</div>` : ''}</div>`).join('');
 }
 
+// ---------- achievements (all-time; badge art: img/badges/, vectorized from the user's artwork) ----------
+const MILESTONES = [10, 25, 50, 100, 200, 365, 500, 1000];
+function renderAchievements() {
+  const box = $('#achv');
+  const ss = S.sessions;
+  if (!ss.length) { box.hidden = true; return; }
+  // PRs: every time a main lift's e1RM beat all previous sessions (first session excluded)
+  let prCount = 0;
+  let lastPr = null;
+  for (const l of MAIN_LIFTS) {
+    const st = liftStats(S.lifts[l.key], '0000-00-00', '9999-12-31');
+    st.pts.forEach((p, i) => { if (i > 0 && st.prs[i]) { prCount += 1; if (!lastPr || p.datestr >= lastPr.datestr) lastPr = { ...p, label: l.label }; } });
+  }
+  // weekly streak: consecutive weeks with ≥1 session, counting back from this week (or last week if this one is still empty)
+  const weeks = weeksInRange(ss[0].datestr, S.today);
+  const w = weekly(ss, weeks, S.today, ss[0].datestr);
+  let i = w.sessions.length - 1;
+  if (i >= 0 && !w.sessions[i]) i -= 1;
+  let streak = 0;
+  for (; i >= 0 && w.sessions[i] > 0; i -= 1) streak += 1;
+  const fullWeeks = w.strength.filter((n, k) => w.planned[k] && n >= w.planned[k]).length;
+  const vol = ss.reduce((a, s) => a + s.volumeKg, 0);
+  const sets = ss.reduce((a, s) => a + (s.workSets || 0), 0);
+  const km = S.cardio.reduce((a, c) => a + (c.distanceKm || 0), 0);
+  const bw = S.body.filter((r) => r.type === 'weight');
+  const dW = bw.length >= 2 ? bw.at(-1).value - bw[0].value : null;
+  const next = MILESTONES.find((m) => m > ss.length);
+  const items = [
+    { b: 'pr', v: `${prCount}<small>次</small>`, l: '主项新纪录', t: lastPr ? `最近：${lastPr.label} ${lastPr.e1rm.toFixed(1)}kg（${lastPr.datestr}）` : '', on: prCount > 0 },
+    { b: 'streak', v: `${streak}<small>周</small>`, l: '连续训练周', on: streak > 0 },
+    { b: 'week', v: `${fullWeeks}<small>周</small>`, l: `达成每周 ${PLAN_PER_WEEK} 练`, on: fullWeeks > 0 },
+    { b: 'volume', v: vol >= 1000 ? `${nf(vol / 1000, 1)}<small>t</small>` : `${nf(vol)}<small>kg</small>`, l: '累计训练量', on: vol > 0 },
+    { b: 'heart', v: `${nf(km, 1)}<small>km</small>`, l: '累计有氧距离', on: km > 0 },
+    { b: 'weight-down', v: dW === null ? '—' : `${dW > 0 ? '+' : ''}${dW.toFixed(1)}<small>kg</small>`, l: '体重累计变化', on: dW !== null && dW < 0 },
+    { b: 'muscle', v: `${nf(sets)}<small>组</small>`, l: '累计工作组', on: sets > 0 },
+    { b: 'milestone', v: `${ss.length}<small>次</small>`, l: next ? `距 ${next} 次还差 ${next - ss.length}` : '训练次数', on: ss.length >= MILESTONES[0] },
+  ];
+  box.hidden = false;
+  box.innerHTML = items.map((x) => `<div class="ach${x.on ? '' : ' locked'}" title="${esc(x.t || x.l)}">
+    <img src="img/badges/badge-${x.b}.svg" alt="" width="40" height="40"><div style="min-width:0"><div class="v">${x.v}</div><div class="l">${x.l}</div></div></div>`).join('');
+}
+
 // ---------- weekly volume ----------
 function renderVolume() {
   const box = $('#volChart');
@@ -255,7 +299,7 @@ function renderLifts() {
     const ch = st.change;
     return `<button type="button" class="lift" data-k="${l.key}" ${st.pts.length ? '' : 'disabled'} aria-label="${l.label} 估算 1RM，点击放大">
       <div class="lift-head">
-        <span class="eyebrow">${l.label}</span>
+        <span class="eyebrow">${l.label}${st.prs.some(Boolean) ? '<img class="lift-pr" src="img/badges/badge-pr.svg" alt="区间内创纪录" title="区间内创历史纪录">' : ''}</span>
         <span class="lift-chg ${ch === null ? 'delta-flat' : ch >= 0 ? 'delta-good' : 'delta-bad'}">${ch === null ? '—' : `${ch >= 0 ? '▲' : '▼'} ${Math.abs(ch).toFixed(1)}%`}</span>
       </div>
       <div class="lift-val">${last ? `${last.e1rm.toFixed(1)}<small>kg</small>` : '—'}</div>

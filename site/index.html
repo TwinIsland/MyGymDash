@@ -6,7 +6,7 @@
   <title>MyGymDash · 训练看板</title>
   <meta name="description" content="个人训练数据看板：训练量趋势、力量进步、有氧与身体数据（数据来自训记）。">
   <meta name="theme-color" content="#111110">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='4.5' y='4.5' width='23' height='23' fill='none' stroke='%23978365'/%3E%3Cpath d='M9 16h14M11 12v8M21 12v8' stroke='%23cbb99f' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -22,7 +22,7 @@
 
   <nav class="app-nav" aria-label="主导航">
     <div class="container-xl">
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">MG</span>MyGymDash</a>
+      <a class="brand" href="./"><img class="brand-logo" src="img/logo.svg" alt="" width="24" height="24">MyGymDash</a>
       <div class="nav-links">
         <a href="#overview">概览</a>
         <a href="#volume">训练量</a>
@@ -44,6 +44,7 @@
     <div id="fatal" hidden></div>
 
     <div id="dash">
+      <div class="hero" aria-hidden="true"><img src="img/hero-deadlift.svg" alt=""></div>
       <header class="page-head" id="overview">
         <div>
           <div class="eyebrow" id="todayLabel">&nbsp;</div>
@@ -58,6 +59,7 @@
             <button type="button" data-p="6M">6M</button>
             <button type="button" data-p="ALL">ALL</button>
           </div>
+          <a class="btn-export" id="exportPdf" href="report.html">导出 PDF 报表</a>
         </div>
       </header>
 
@@ -69,6 +71,9 @@
         <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
         <div class="kpi"><div class="skeleton" style="height:84px"></div></div>
       </section>
+
+      <!-- Achievements (all-time) -->
+      <section class="achv" id="achv" aria-label="成就"></section>
 
       <!-- Weekly volume -->
       <section class="section" id="volume" aria-labelledby="volTitle">
@@ -167,7 +172,7 @@
               <p class="panel-sub">点为每日体重，金线为 7 日均值，绿线为体脂率（右轴）</p>
             </div>
           </div>
-          <div class="stat-strip mb-3" id="bodyStats"></div>
+          <div class="mb-3" id="bodyStats"></div>
           <div class="row gap-grid">
             <div class="col-lg-8" id="bodyMainCol"><div class="chart chart-lg" id="bodyChart" role="img" aria-label="体重与体脂趋势"></div></div>
             <div class="col-lg-4" id="compCol">
@@ -206,7 +211,7 @@
         <a id="demoLink" href="?demo=1">查看示例数据</a>
         <a href="https://github.com/Foveluy/Xunji-movements" rel="noopener">训记动作名表</a>
       </div>
-      <p class="mb-1" id="attribution"><span id="attrText">Exercise illustrations: Everkinetic (Greg Priday), CC BY-SA 4.0, modified. Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT).</span> <a id="creditsLink" href="assets/CREDITS.md" hidden>完整署名与许可</a></p>
+      <p class="mb-1" id="attribution"><span id="attrText">Exercise illustrations: Everkinetic (Greg Priday), CC BY-SA 4.0, modified. Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT). Logo, hero &amp; badges: original artwork for this site.</span> <a id="creditsLink" href="assets/CREDITS.md" hidden>完整署名与许可</a></p>
       <p class="mb-1">图表 Apache ECharts（Apache-2.0）· 界面 Bootstrap（MIT）· 配色 Radix Colors（MIT）</p>
       <p class="mb-0 num" id="footUpdated"></p>
     </div>
