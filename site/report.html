@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyGymDash · 训练报表</title>
+  <meta name="description" content="可打印 / 导出 PDF 的训练报表（按所选区间）。">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/report.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" integrity="sha384-Mx5lkUEQPM1pOJCwFtUICyX45KNojXbkWdYhkKUKsbv391mavbfoAmONbzkgYPzR" crossorigin="anonymous"></script>
+  <script defer src="assets/exercises/lookup.js"></script>
+  <script type="module" src="js/report.js"></script>
+</head>
+<body>
+  <!-- Screen-only toolbar; hidden when printing. -->
+  <div class="toolbar" role="toolbar" aria-label="报表操作">
+    <a class="tb-back" id="backLink" href="./">← 返回看板</a>
+    <div class="seg" id="periodSeg" role="group" aria-label="报表区间">
+      <button type="button" data-p="4W">4W</button>
+      <button type="button" data-p="12W">12W</button>
+      <button type="button" data-p="6M">6M</button>
+      <button type="button" data-p="ALL">ALL</button>
+    </div>
+    <button type="button" class="tb-print" id="printBtn" disabled>导出 PDF</button>
+    <p class="tb-hint">在打印窗口中把「目标打印机」选为「另存为 PDF」，纸张 A4、边距默认即可。</p>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="stage-inner" id="stageInner">
+    <article class="sheet" id="sheet" aria-busy="true">
+      <header class="r-head">
+        <div class="r-brand"><img class="brand-logo" src="img/logo.svg" alt="" width="24" height="24">MyGymDash</div>
+        <div class="r-meta" id="rMeta"></div>
+      </header>
+      <h1 class="r-title">训练报表 <span id="rPeriod"></span></h1>
+      <p class="r-range num" id="rRange">正在生成…</p>
+      <div id="rBody"></div>
+      <footer class="r-foot">
+        <p id="rSource"></p>
+        <p>Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT). 图表 Apache ECharts（Apache-2.0）· 配色 Radix Colors（MIT）。</p>
+      </footer>
+    </article>
+    </div>
+  </div>
+</body>
+</html>

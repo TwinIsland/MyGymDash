@@ -31,6 +31,10 @@ export function theme() {
 
 export const hasECharts = () => typeof window.echarts !== 'undefined';
 
+// Render settings. The PDF report switches to SVG (vector output in the PDF), no animation, no zoom UI.
+const CFG = { renderer: 'canvas', animation: true, print: false };
+export function configure(opts = {}) { Object.assign(CFG, opts); T = null; }
+
 const instances = new Map();
 const ro = typeof ResizeObserver !== 'undefined'
   ? new ResizeObserver((entries) => entries.forEach((e) => instances.get(e.target)?.resize()))
@@ -48,9 +52,12 @@ export function mount(el, option) {
   if (inst && inst.getDom() !== el) inst = null;
   if (!inst) {
     el.innerHTML = '';
-    inst = window.echarts.init(el, null, { renderer: 'canvas' });
+    inst = window.echarts.init(el, null, { renderer: CFG.renderer });
     instances.set(el, inst);
     ro?.observe(el);
+  }
+  if (CFG.print) {
+    option = { ...option, dataZoom: [], tooltip: { show: false } };
   }
   inst.setOption(option, true);
   return inst;
@@ -67,7 +74,7 @@ const reduceMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)
 function base(t) {
   return {
     backgroundColor: 'transparent',
-    animation: !reduceMotion(),
+    animation: CFG.animation && !reduceMotion(),
     animationDuration: 450,
     animationEasing: 'cubicOut',
     animationDurationUpdate: 300,
