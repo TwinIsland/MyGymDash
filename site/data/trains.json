@@ -1,0 +1,135 @@
+{
+ "schema": "mygymdash/1",
+ "generated_at": "2026-12-03T16:52:51Z",
+ "trains": [
+  {
+   "localid": 4623317884694735,
+   "datestr": "2026-11-27",
+   "title": "步行",
+   "start": 1795784447179,
+   "end": 1795789058228,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 4611,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "6.24",
+        "calories": "437",
+        "workoutTime": "4611.049504041672",
+        "avgHeartRate": "91",
+        "maxHeartRate": "116",
+        "minHeartRate": "74"
+       },
+       "heartRate": {
+        "avg": 91,
+        "max": 116,
+        "min": 74,
+        "duration": 4611
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 8258933334986266,
+   "datestr": "2026-11-30",
+   "title": "步行",
+   "start": 1796039954059,
+   "end": 1796045763729,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 4413,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "6.29",
+        "calories": "401",
+        "workoutTime": "4413.956291913986",
+        "avgHeartRate": "99",
+        "maxHeartRate": "122",
+        "minHeartRate": "72"
+       },
+       "heartRate": {
+        "avg": 99,
+        "max": 122,
+        "min": 72,
+        "duration": 4413
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 6621107973863507,
+   "datestr": "2026-12-02",
+   "title": "步行",
+   "start": 1796208549889,
+   "end": 1796210044826,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 1494,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "2.15",
+        "calories": "165",
+        "workoutTime": "1494.9371020793917",
+        "avgHeartRate": "114",
+        "maxHeartRate": "126",
+        "minHeartRate": "102"
+       },
+       "heartRate": {
+        "avg": 114,
+        "max": 126,
+        "min": 102,
+        "duration": 1494
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
