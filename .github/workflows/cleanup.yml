@@ -1,0 +1,43 @@
+# Deletes old *runs* (logs/history) of the sync workflow, keeping only today's
+# (in SYNC_TZ). Touches nothing else: no data, no commits, no other workflows.
+name: cleanup
+
+on:
+  schedule:
+    - cron: "10 16 * * *"   # 00:10 Asia/Singapore (UTC+8)
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: cleanup
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SYNC_TZ: ${{ vars.SYNC_TZ || 'Asia/Singapore' }}
+      WORKFLOW: sync.yml
+    steps:
+      - name: Delete completed sync runs created before today
+        run: |
+          set -euo pipefail
+          cutoff=$(TZ="$SYNC_TZ" date +%FT00:00:00%:z)
+          echo "deleting completed $WORKFLOW runs created before $cutoff"
+          deleted=0
+          for round in $(seq 1 30); do
+            # always re-read page 1: deleting shifts the pages
+            ids=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/$WORKFLOW/runs" \
+                    -f status=completed -f created="<$cutoff" -F per_page=100 \
+                    --jq '.workflow_runs[] | select(.status == "completed") | .id')
+            [ -z "$ids" ] && break
+            for id in $ids; do
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$id" >/dev/null && deleted=$((deleted + 1)) \
+                || echo "::warning::could not delete run $id"
+            done
+          done
+          echo "deleted $deleted run(s)"
