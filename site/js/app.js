@@ -12,7 +12,7 @@ import {
 } from './analytics.js';
 import {
   mount, hasECharts, theme, sparkline, calendarOption, volumeTrendOption, adherenceOption, liftOption,
-  cardioMiniOption, bodyOption, compositionOption,
+  cardioMiniOption, bodyOption, compositionOption, hideAllTips,
 } from './charts.js';
 import { icon, autoHydrateIcons, sanitizeSvg } from './icons.js';
 
@@ -682,6 +682,13 @@ function probeCredits() {
   fetch(a.getAttribute('href'), { method: 'HEAD' }).then((r) => { if (r.ok) a.hidden = false; }).catch(() => {});
 }
 
+function closeOverlays() {
+  hideAllTips();
+  liftModal?.hide();
+  offcanvas?.hide();
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) hideAllTips(); });
+
 function setupNavSpy() {
   // Scroll-position spy: the active link is the last visible section whose top has passed
   // a line just below the sticky nav. Pinned to the first section at the very top and to
@@ -701,6 +708,8 @@ function setupNavSpy() {
     links.forEach((a) => a.classList.toggle('active', a === cur[0]));
   };
   const req = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  // Jumping to another section closes whatever was opened from a chart (tooltip, lift modal, session drawer).
+  links.forEach((a) => a.addEventListener('click', closeOverlays));
   addEventListener('scroll', req, { passive: true });
   addEventListener('resize', req);
   update();
