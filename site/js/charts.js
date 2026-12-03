@@ -357,7 +357,7 @@ export function bodyOption(b, { compact }) {
   const series = [];
   if (hasW) {
     series.push({ name: '每日体重', type: 'scatter', yAxisIndex: 0, data: b.weights.map((r) => [r.datestr, +r.value.toFixed(2)]), symbol: 'rect', symbolSize: 4, itemStyle: { color: t.text2, opacity: 0.45 }, z: 2 });
-    series.push({ name: '7 日均值', type: 'line', yAxisIndex: 0, data: b.ma.map((r) => [r.datestr, r.value === null ? null : +r.value.toFixed(2)]), symbol: 'none', smooth: 0.3, lineStyle: { color: t.gold, width: 2 }, z: 3 });
+    series.push({ name: '7 日均值', type: 'line', yAxisIndex: 0, data: b.ma.map((r) => [r.datestr, r.value === null ? null : +r.value.toFixed(2)]), symbol: 'none', smooth: 0.3, lineStyle: { color: t.gold, width: 2 }, itemStyle: { color: t.gold }, z: 3 });
   }
   if (hasF) {
     series.push({ name: '体脂率', type: 'line', yAxisIndex: hasW ? 1 : 0, data: b.fats.map((r) => [r.datestr, +r.value.toFixed(2)]), symbol: 'rect', symbolSize: 4, lineStyle: { color: t.jade, width: 1.5 }, itemStyle: { color: t.jade }, z: 3 });
