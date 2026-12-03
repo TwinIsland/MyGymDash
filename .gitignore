@@ -3,3 +3,5 @@ raw/
 *.raw.json
 xunji_*.json
 .env
+__pycache__/
+*.pyc
