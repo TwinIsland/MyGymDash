@@ -98,6 +98,7 @@ def main() -> int:
     ap.add_argument("--schema-version-type", choices=["str", "int"], default="str",
                     help="send schema_version as JSON string or number (default: str)")
     ap.add_argument("--full", action="store_true", help="include_full_data=true (30 s rate limit)")
+    ap.add_argument("--quiet", action="store_true", help="do not print the response body (for public CI logs)")
     ap.add_argument("--out", help="also write the decoded body to this file (keep it OUT of the repo)")
     a = ap.parse_args()
 
@@ -146,7 +147,8 @@ def main() -> int:
         print("[warn] body is not JSON; printing as text", file=sys.stderr)
     text = redact(text, key)
 
-    print(text)
+    if not a.quiet:
+        print(text)
     if a.out:
         Path(a.out).write_text(text + "\n", encoding="utf-8")
         print(f"[out] wrote {a.out}", file=sys.stderr)

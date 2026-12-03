@@ -1,0 +1,69 @@
+# Manual, READ-ONLY probe of the Xunji APIs.
+# Raw responses never reach the (public) log or artifacts; a masked copy
+# (free text replaced, see scripts/mask.py) is pushed to branch `probe-output`.
+name: probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to probe (training API, one request per day per mode)"
+        default: "7"
+      tz:
+        description: "IANA timezone used to compute 'today'"
+        default: "UTC"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: xunji-api
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe (bodies are written to $RUNNER_TEMP, not logged)
+        env:
+          XUNJI_TRAIN_KEY: ${{ secrets.XUNJI_TRAIN_KEY }}
+          XUNJI_BODY_KEY: ${{ secrets.XUNJI_BODY_KEY }}
+          DAYS: ${{ inputs.days }}
+          TZ: ${{ inputs.tz }}
+        run: |
+          set -u
+          raw="$RUNNER_TEMP/raw"; mkdir -p "$raw"
+          case "$DAYS" in ''|*[!0-9]*) echo "bad days"; exit 1;; esac
+          [ "$DAYS" -le 31 ] || { echo "days too large"; exit 1; }
+          if [ -z "${XUNJI_TRAIN_KEY:-}" ]; then echo "::error::secret XUNJI_TRAIN_KEY missing"; exit 1; fi
+          # pass 1: light mode, one request per distinct day
+          for i in $(seq 0 $((DAYS - 1))); do
+            d=$(date -d "-$i day" +%F)
+            python3 scripts/probe_trains.py --quiet --date "$d" --out "$raw/train_$d.json" || true
+            sleep 3
+          done
+          sleep 35   # same-day limit before switching to full mode
+          # pass 2: full mode
+          for i in $(seq 0 $((DAYS - 1))); do
+            d=$(date -d "-$i day" +%F)
+            python3 scripts/probe_trains.py --quiet --full --date "$d" --out "$raw/train_full_$d.json" || true
+            sleep 3
+          done
+          if [ -n "${XUNJI_BODY_KEY:-}" ]; then
+            python3 scripts/probe_body.py --quiet --start "$(date -d '-30 day' +%F)" --out "$raw/body.json" || true
+          else
+            echo "::warning::secret XUNJI_BODY_KEY missing, skipping body probe"
+          fi
+          python3 scripts/mask.py "$raw" "$RUNNER_TEMP/masked"
+          rm -rf "$raw"
+      - name: Publish masked samples to branch probe-output
+        run: |
+          cd "$RUNNER_TEMP/masked"
+          git init -q -b probe-output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "masked probe output (run $GITHUB_RUN_ID)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe-output

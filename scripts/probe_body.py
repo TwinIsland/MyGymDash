@@ -38,6 +38,7 @@ def main() -> int:
     ap.add_argument("--types", default="weight,bodyfat", help="comma-separated types (default: weight,bodyfat)")
     ap.add_argument("--limit", type=int, default=100)
     ap.add_argument("--schema-version", help="only sent if given; copy from the doc if the server asks for it")
+    ap.add_argument("--quiet", action="store_true", help="do not print the response body (for public CI logs)")
     ap.add_argument("--out", help="also write the decoded body to this file (keep it OUT of the repo)")
     a = ap.parse_args()
 
@@ -83,7 +84,8 @@ def main() -> int:
         obj = None
         print("[warn] body is not JSON; printing as text", file=sys.stderr)
     text = redact(text, key)
-    print(text)
+    if not a.quiet:
+        print(text)
     if a.out:
         Path(a.out).write_text(text + "\n", encoding="utf-8")
         print(f"[out] wrote {a.out}", file=sys.stderr)
