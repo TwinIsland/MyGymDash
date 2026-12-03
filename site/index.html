@@ -31,6 +31,7 @@
         <a href="#body">身体</a>
         <a href="#sessions">记录</a>
         <a href="help.html">帮助</a>
+        <a href="settings.html">设置</a>
       </div>
       <div class="nav-meta">
         <a id="sampleBadge" class="badge-sample" href="./" title="当前显示的是示例数据，点击查看真实数据" hidden>示例数据</a>
@@ -43,7 +44,6 @@
     <div id="fatal" hidden></div>
 
     <div id="dash">
-      <div class="hero" aria-hidden="true"><img src="img/hero-deadlift.svg" alt=""></div>
       <header class="page-head" id="overview">
         <div>
           <div class="eyebrow" id="todayLabel">&nbsp;</div>
@@ -125,7 +125,7 @@
                 <div>
                   <div class="eyebrow">计划完成</div>
                   <h3 class="panel-title">每周力量训练 vs 计划</h3>
-                  <p class="panel-sub">计划：周一 胸+三头 · 周二 背+二头 · 周三 腿 · 周五 肩+手臂 · 周六 全身</p>
+                  <p class="panel-sub" id="planText">计划：周一 胸+三头 · 周二 背+二头 · 周三 腿 · 周五 肩+手臂 · 周六 全身</p>
                 </div>
                 <div class="head-stats" id="adhStats"></div>
               </div>
@@ -210,7 +210,7 @@
         <a id="demoLink" href="?demo=1">查看示例数据</a>
         <a href="https://github.com/Foveluy/Xunji-movements" rel="noopener">训记动作名表</a>
       </div>
-      <p class="mb-1" id="attribution"><span id="attrText">Exercise illustrations: Everkinetic (Greg Priday), CC BY-SA 4.0, modified. Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT). Logo, hero &amp; badges: original artwork for this site.</span> <a id="creditsLink" href="assets/CREDITS.md" hidden>完整署名与许可</a></p>
+      <p class="mb-1" id="attribution"><span id="attrText">Exercise illustrations: Everkinetic (Greg Priday), CC BY-SA 4.0, modified. Icons: Tabler Icons (MIT). Body map: react-body-highlighter (MIT). Logo &amp; badges: original artwork for this site. Signature: Great Vibes (OFL).</span> <a id="creditsLink" href="assets/CREDITS.md" hidden>完整署名与许可</a></p>
       <p class="mb-1">图表 Apache ECharts（Apache-2.0）· 界面 Bootstrap（MIT）· 配色 Radix Colors（MIT）· 字体 Inter / Noto Sans SC / JetBrains Mono（SIL OFL 1.1，自托管）</p>
       <p class="mb-0 num" id="footUpdated"></p>
     </div>

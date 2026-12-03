@@ -1,13 +1,14 @@
 // app.js — loads data and renders the dashboard. Works only on the normalized model (adapter.js);
 // trend math lives in metrics.js, domain aggregates in analytics.js.
+import { SETTINGS, applyChrome } from './settings.js'; // first: applies the configured time zone
 import { normalizeTrains, normalizeBody, DataError } from './adapter.js';
 import { loadExerciseMap } from './exercise-map.js';
 import {
-  dateInTZ, periodWindow, lastWeeks, addDays, weekStart, pctChange, linearRegression, daysBetween, mean, weeksInRange,
+  TZ, dateInTZ, periodWindow, lastWeeks, addDays, weekStart, pctChange, linearRegression, daysBetween, mean, weeksInRange,
 } from './metrics.js';
 import {
   enrich, weekly, periodTotals, liftSeries, liftStats, cardioRecords, efficiency, bodySeries,
-  muscleSetsPerWeek, MAIN_LIFTS, MUSCLES, PLAN_PER_WEEK,
+  muscleSetsPerWeek, MAIN_LIFTS, MUSCLES, PLAN_PER_WEEK, PLAN_TEXT,
 } from './analytics.js';
 import {
   mount, hasECharts, theme, sparkline, calendarOption, volumeTrendOption, adherenceOption, liftOption,
@@ -28,7 +29,7 @@ function fmtDate(datestr, { weekday = true, year = false } = {}) {
   return `${year ? `${d.getUTCFullYear()}年` : ''}${d.getUTCMonth() + 1}月${d.getUTCDate()}日${weekday ? ` 周${WD[d.getUTCDay()]}` : ''}`;
 }
 const fmtMD = (datestr) => `${Number(datestr.slice(5, 7))}/${Number(datestr.slice(8, 10))}`;
-const TIME_FMT = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Singapore', hour: '2-digit', minute: '2-digit', hour12: false });
+const TIME_FMT = new Intl.DateTimeFormat('zh-CN', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false });
 const fmtTime = (d) => (d ? TIME_FMT.format(d) : '');
 function fmtDur(s) {
   if (!s) return '—';
@@ -88,7 +89,7 @@ const PERIOD_KEY = 'mygymdash.period';
 
 const S = {
   sessions: [], body: [], byId: new Map(), daily: new Map(), lifts: {}, cardio: [],
-  today: dateInTZ(new Date()), period: '12W', win: null, first: null, firstTrain: null,
+  today: dateInTZ(new Date()), period: SETTINGS.period, win: null, first: null, firstTrain: null,
 };
 try { const p = localStorage.getItem(PERIOD_KEY); if (['4W', '12W', '6M', 'ALL'].includes(p)) S.period = p; } catch { /* storage unavailable */ }
 
@@ -102,6 +103,9 @@ function showFatal(title, body) {
 
 async function main() {
   autoHydrateIcons();
+  applyChrome();
+  if (!SETTINGS.show.achievements) $('#achv').hidden = true;
+  $('#planText').textContent = `计划：${PLAN_TEXT}`;
   $('#demoLink').href = DEMO ? './' : '?demo=1';
   $('#demoLink').textContent = DEMO ? '查看真实数据' : '查看示例数据';
   probeCredits();
@@ -130,7 +134,7 @@ async function main() {
   const gen = trains.generatedAt || body.generatedAt;
   if (gen) {
     $('#updated').textContent = `更新于 ${fmtMD(dateInTZ(gen))} ${fmtTime(gen)}`;
-    $('#footUpdated').textContent = `数据生成于 ${dateInTZ(gen)} ${fmtTime(gen)}（新加坡时间）`;
+    $('#footUpdated').textContent = `数据生成于 ${dateInTZ(gen)} ${fmtTime(gen)}（${TZ}）`;
   }
 
   S.sessions = enrich(trains.sessions, body.records);
@@ -199,12 +203,12 @@ function renderKpis() {
   const prevLabel = `vs 前 ${w.weeks.length} 周`;
   const hasStrength = S.sessions.some((s) => s.volumeKg > 0);
   const tiles = [
-    { ico: 'calendar-stats', label: '训练次数', value: `${cur.sessions}<small>次</small>`, d: delta(cur.sessions, prev.sessions), spark: wk.sessions, sub: `力量 ${cur.strength} · 有氧 ${cur.sessions - cur.strength}` },
+    { ico: 'calendar-stats', label: '训练次数', value: `${cur.sessions}<small>次</small>`, d: delta(cur.sessions, prev.sessions), spark: wk.sessions },
     hasStrength
       ? { ico: 'barbell', label: '训练量', value: fmtKg(cur.volume), d: delta(cur.volume, prev.volume), spark: wk.volume }
       : { ico: 'barbell', label: '训练量', value: '—', d: '<span class="delta-flat">暂无力量训练</span>', spark: wk.volume },
     { ico: 'clock', label: '训练时长', value: `${nf(cur.hours, 1)}<small>h</small>`, d: delta(cur.hours, prev.hours), spark: wk.hours },
-    { ico: 'target', label: '计划完成率', value: cur.adherence === null ? '—' : `${Math.round(cur.adherence * 100)}<small>%</small>`, d: cur.adherence !== null && prev.adherence != null ? delta(cur.adherence * 100, prev.adherence * 100, { abs: true, unit: ' pt' }) : '<span class="delta-flat">— 无对比</span>', spark: wk.adherence.map((v) => (v === null ? null : v * 100)), sub: `计划 ${PLAN_PER_WEEK} 次/周` },
+    { ico: 'target', label: '计划完成率', value: cur.adherence === null ? '—' : `${Math.round(cur.adherence * 100)}<small>%</small>`, d: cur.adherence !== null && prev.adherence != null ? delta(cur.adherence * 100, prev.adherence * 100, { abs: true, unit: ' pt' }) : '<span class="delta-flat">— 无对比</span>', spark: wk.adherence.map((v) => (v === null ? null : v * 100)) },
     { ico: 'route', label: '有氧距离', value: `${nf(cur.cardioKm, 1)}<small>km</small>`, d: delta(cur.cardioKm, prev.cardioKm), spark: wk.cardioKm },
     cur.weightLast || bodyW.length
       ? { ico: 'scale', label: '体重', value: cur.weightLast ? `${cur.weightLast.value.toFixed(1)}<small>kg</small>` : `${bodyW.at(-1).value.toFixed(1)}<small>kg</small>`, d: cur.weightRate !== null ? `<span class="${cur.weightRate <= 0 ? 'delta-good' : 'delta-bad'}">${cur.weightRate <= 0 ? '▼' : '▲'} ${Math.abs(cur.weightRate).toFixed(2)} kg/周</span>` : '<span class="delta-flat">数据不足</span>', spark: wWeekly, goodDown: true }
@@ -221,6 +225,7 @@ function renderKpis() {
 const MILESTONES = [10, 25, 50, 100, 200, 365, 500, 1000];
 function renderAchievements() {
   const box = $('#achv');
+  if (!SETTINGS.show.achievements) { box.hidden = true; return; }
   const ss = S.sessions;
   if (!ss.length) { box.hidden = true; return; }
   // PRs: every time a main lift's e1RM beat all previous sessions (first session excluded)

@@ -54,6 +54,12 @@ export function mount(el, option) {
     el.innerHTML = '';
     inst = window.echarts.init(el, null, { renderer: CFG.renderer });
     instances.set(el, inst);
+    // Wheel guard: unless Shift is held, the wheel event never reaches ECharts, so the page scrolls
+    // even when the pointer rests on a chart. Capture phase on the container runs before zrender's listener.
+    if (!el.dataset.wheelGuard) {
+      el.addEventListener('wheel', (e) => { if (!e.shiftKey) e.stopPropagation(); }, { capture: true, passive: true });
+      el.dataset.wheelGuard = '1';
+    }
     ro?.observe(el);
   }
   if (CFG.print) {
@@ -107,8 +113,15 @@ const legend = (t, extra = {}) => ({
   top: 0, left: 0, icon: 'rect', itemWidth: 10, itemHeight: 10, itemGap: 14,
   textStyle: { color: t.text2, fontSize: 11.5 }, ...extra,
 });
+// Scrolling the page must always win over the charts:
+//  - mouse: zoom only with Shift+wheel, pan only with Shift+drag (see also the wheel guard in mount());
+//  - touch / coarse pointers: no "inside" zoom at all (it would capture vertical swipes); the slider stays.
+const coarse = () => typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
+const insideZoom = (xAxisIndex) => (coarse() ? [] : [{
+  type: 'inside', xAxisIndex, zoomOnMouseWheel: 'shift', moveOnMouseWheel: false, moveOnMouseMove: 'shift', preventDefaultMouseMove: false,
+}]);
 const zoom = (t, xAxisIndex = 0, slider = true) => [
-  { type: 'inside', xAxisIndex, zoomOnMouseWheel: 'shift', moveOnMouseWheel: false },
+  ...insideZoom(xAxisIndex),
   ...(slider ? [{
     type: 'slider', xAxisIndex, height: 14, bottom: 4, borderColor: t.axis, backgroundColor: 'transparent',
     fillerColor: 'rgba(203,185,159,0.10)', handleSize: 14, handleStyle: { color: t.surface, borderColor: t.faint, borderRadius: 0 },
@@ -231,7 +244,7 @@ export function volumeTrendOption(w, { colors, hasVolume, compact }) {
       yAx(t, { gridIndex: 1, splitNumber: 1, axisLabel: { ...a.axisLabel, formatter: (v) => (v ? `${v}h` : '') }, splitLine: { show: false } }),
     ],
     axisPointer: { link: [{ xAxisIndex: 'all' }] },
-    dataZoom: many ? zoom(t, [0, 1], true) : [{ type: 'inside', xAxisIndex: [0, 1], zoomOnMouseWheel: 'shift', moveOnMouseWheel: false }],
+    dataZoom: many ? zoom(t, [0, 1], true) : insideZoom([0, 1]),
     tooltip: tooltip(t, {
       trigger: 'axis',
       axisPointer: { type: 'shadow', shadowStyle: { color: 'rgba(255,255,255,0.025)' } },

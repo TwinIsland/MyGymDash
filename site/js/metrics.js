@@ -4,7 +4,9 @@
 // All calendar math is done on UTC midnights of those strings, so the browser's own time zone
 // never shifts a day.
 
-export const TZ = 'Asia/Singapore';
+export let TZ = 'Asia/Singapore';
+/** Configured from settings.js at page load. */
+export function setTZ(tz) { TZ = tz; }
 const DAY = 86400000;
 
 // ---------- dates ----------
