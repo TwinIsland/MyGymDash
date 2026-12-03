@@ -1,0 +1,80 @@
+# READ-ONLY sync of Xunji training + body data into site/data/*.json on main.
+# Help: see the site's help page. Schedule below is in UTC.
+name: sync
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # every 15 min (UTC); GitHub may delay runs
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Single day, YYYY-MM-DD. Leave all three empty for today + yesterday."
+        default: ""
+      start_date:
+        description: "Range start, YYYY-MM-DD (inclusive). Use with end_date; max 92 days."
+        default: ""
+      end_date:
+        description: "Range end, YYYY-MM-DD (inclusive)."
+        default: ""
+
+permissions:
+  contents: write
+  actions: write      # to trigger the Pages deploy after new data is committed
+
+concurrency:
+  group: xunji-api     # shared with probe: never two API clients at once
+  cancel-in-progress: false
+
+env:
+  SYNC_TZ: ${{ vars.SYNC_TZ || 'Asia/Singapore' }}   # defines "today"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check secret
+        id: pre
+        env:
+          K: ${{ secrets.XUNJI_TRAIN_KEY }}
+        run: |
+          if [ -n "$K" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "::notice::XUNJI_TRAIN_KEY not configured; skipping scheduled sync"
+          else
+            echo "::error::secret XUNJI_TRAIN_KEY is missing"; exit 1
+          fi
+      - uses: actions/checkout@v4
+        if: steps.pre.outputs.ok == 'true'
+        with:
+          ref: main
+      - name: Sync
+        id: sync
+        if: steps.pre.outputs.ok == 'true'
+        env:
+          XUNJI_TRAIN_KEY: ${{ secrets.XUNJI_TRAIN_KEY }}
+          XUNJI_BODY_KEY: ${{ secrets.XUNJI_BODY_KEY }}
+          IN_DATE: ${{ inputs.date }}
+          IN_START: ${{ inputs.start_date }}
+          IN_END: ${{ inputs.end_date }}
+        run: python3 scripts/sync.py --date "$IN_DATE" --start "$IN_START" --end "$IN_END"
+      - name: Commit data
+        id: commit
+        if: steps.pre.outputs.ok == 'true' && steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/trains.json site/data/body.json
+          git commit -q -m "data: sync $(TZ=$SYNC_TZ date +'%F %H:%M %Z')"
+          for i in 1 2 3; do
+            git push origin HEAD:main && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            git pull -q --rebase origin main
+          done
+          exit 1
+      - name: Trigger Pages deploy
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            || echo "::warning::could not trigger pages.yml (not on main yet?)"
