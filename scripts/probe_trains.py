@@ -19,8 +19,8 @@ Python >= 3.8, stdlib only.
 
 Usage:
   export XUNJI_TRAIN_KEY='...'            # do NOT put it in a file in the repo
-  python3 scripts/probe_trains.py --schema-version <value from doc> --date 2026-12-01
-  python3 scripts/probe_trains.py --schema-version <...> --date 2026-12-01 --full --out raw.json
+  python3 scripts/probe_trains.py --date 2026-12-01
+  python3 scripts/probe_trains.py --date 2026-12-01 --full --out /tmp/xunji_day.json
 """
 import argparse
 import datetime as dt
@@ -92,9 +92,9 @@ def rate_mark(datestr: str, full: bool) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--date", default=dt.date.today().isoformat(),
-                    help="datestr sent verbatim (default: today, YYYY-MM-DD; use the format the doc specifies)")
-    ap.add_argument("--schema-version", required=True,
-                    help="schema_version sent verbatim; copy the value from the API doc")
+                    help="datestr, YYYY-MM-DD (default: today)")
+    ap.add_argument("--schema-version", default="train_open_api_v2",
+                    help="schema_version sent verbatim (default: train_open_api_v2)")
     ap.add_argument("--schema-version-type", choices=["str", "int"], default="str",
                     help="send schema_version as JSON string or number (default: str)")
     ap.add_argument("--full", action="store_true", help="include_full_data=true (30 s rate limit)")
