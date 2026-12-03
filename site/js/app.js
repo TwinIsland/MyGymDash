@@ -338,7 +338,7 @@ function renderAdherence() {
   const planned = w.planned.reduce((a, b) => a + b, 0);
   const done = w.strength.reduce((a, n, i) => a + Math.min(n, w.planned[i]), 0);
   const full = w.strength.filter((n, i) => w.planned[i] && n >= w.planned[i]).length;
-  $('#adhStats').innerHTML = `<div class="stat-strip">${stat('完成率', planned ? `${Math.round((done / planned) * 100)}<small>%</small>` : '—')}${stat('达标周', `${full}<small>/ ${w.weeks.length}</small>`)}</div>`;
+  $('#adhStats').innerHTML = `<div class="stat-strip">${stat('完成率', planned ? `${Math.round((done / planned) * 100)}<small>%</small>` : '—')}${stat('达标周', `${full}<small>/ ${w.planned.filter((x) => x > 0).length}</small>`)}</div>`;
   if (!S.sessions.some((s) => s.kind !== 'cardio')) {
     box.innerHTML = stateBox('还没有力量训练记录', `计划每周 ${PLAN_PER_WEEK} 次力量训练；记录后这里会逐周对比计划与实际。`, 'target');
     box.style.height = 'auto';
@@ -614,7 +614,7 @@ function movementHtml(m) {
     const tag = TYPE_TAG[x.kind] || (x.kind === 'unknown' ? [String(x.rawType), ''] : null);
     const subs = [
       ...x.drops.map((d) => `<tr class="sub${d.done ? '' : ' undone'}"><td class="idx">↳</td><td class="wt num">${weightCell(d, x)}</td><td class="r num">× ${d.reps ?? '—'}</td><td class="r"></td><td><span class="tag-type tag-drop">递减</span></td></tr>`),
-      ...x.partners.map((p) => `<tr class="sub${p.done ? '' : ' undone'}"><td class="idx">+</td><td class="wt"><span class="num">${weightCell(p, { bodyweight: false })}</span> <span class="text-2">${esc(p.name || '组合动作')}</span></td><td class="r num">× ${p.reps ?? '—'}</td><td class="r"></td><td><span class="tag-type tag-ss">超级组</span></td></tr>`),
+      ...x.partners.map((p) => `<tr class="sub${p.done ? '' : ' undone'}"><td class="idx">+</td><td class="wt"><span class="num">${weightCell(p, { bodyweight: false })}</span> <span class="text-2">${esc(p.name || '组合动作')}</span></td><td class="r num">× ${p.reps ?? '—'}</td><td class="r"></td><td></td></tr>`),
     ];
     return `<tr class="${x.done ? '' : 'undone'}${subs.length ? ' has-sub' : ''}" ${x.done ? '' : 'title="未完成"'}>
       <td class="idx">${warm ? '<span class="tag-warm" title="热身组">热</span>' : n}</td>
