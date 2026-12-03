@@ -68,6 +68,24 @@ export function mount(el, option) {
   inst.setOption(option, true);
   return inst;
 }
+/** Hide every chart tooltip (and axis pointer). Used when the page loses focus or the user navigates. */
+export function hideAllTips() {
+  instances.forEach((inst) => {
+    if (inst.isDisposed?.()) return;
+    inst.dispatchAction({ type: 'hideTip' });
+    inst.dispatchAction({ type: 'updateAxisPointer', currTrigger: 'leave' });
+  });
+}
+if (typeof window !== 'undefined') {
+  // A tapped tooltip on touch screens otherwise stays put until the next tap on that chart, so it
+  // floats over whatever the user scrolls or switches to.
+  let tipTick = false;
+  const onScroll = () => { if (!tipTick) { tipTick = true; requestAnimationFrame(() => { tipTick = false; hideAllTips(); }); } };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('blur', hideAllTips);
+  addEventListener('pagehide', hideAllTips);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) hideAllTips(); });
+}
 export function dispose(el) {
   const inst = instances.get(el);
   if (inst) { inst.dispose(); instances.delete(el); ro?.unobserve(el); }

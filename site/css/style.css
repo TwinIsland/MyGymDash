@@ -68,7 +68,7 @@
 .rounded, [class*="rounded-"], .btn, .badge, .card, .form-control, .form-select, .offcanvas, .modal-content,
 .dropdown-menu, .progress, .nav-pills .nav-link, img, .tooltip, .tooltip-inner { border-radius: 0 !important; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; overflow-x: hidden; overflow-x: clip; }
 body {
   background: var(--bg);
   color: var(--text);
@@ -78,6 +78,7 @@ body {
   font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-x: clip; /* iOS Safari ignores body overflow-x:hidden for page scrolling; clip creates no scroller */
 }
 .num, .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
 .tnum { font-variant-numeric: tabular-nums; }
@@ -111,7 +112,7 @@ a { text-underline-offset: 3px; }
 .badge-sample:hover { color: var(--gold-12); border-color: var(--gold-9); }
 @media (max-width: 991.98px) {
   .app-nav .container-xl { flex-wrap: wrap; gap: 0 var(--s2); }
-  .nav-links { order: 3; width: calc(100% + 32px); margin: 0 -16px; padding: 0 4px; border-top: 1px solid var(--border-soft); }
+  .nav-links { order: 3; width: calc(100% + var(--bs-gutter-x, 1.5rem)); margin: 0 calc(var(--bs-gutter-x, 1.5rem) * -.5); padding: 0 4px; border-top: 1px solid var(--border-soft); }
   .nav-links a { padding: 10px 12px 9px; }
   .nav-meta { margin-left: auto; }
   .brand, .nav-meta { min-height: 52px; } /* breathing room between logo row and the wrapped nav row */
