@@ -1,0 +1,49 @@
+# Reliable 30-minute heartbeat for the sync workflow.
+# GitHub's `schedule` trigger proved far too sparse for this repo (1 run in
+# 19 h), so this job stays alive, dispatches sync.yml every INTERVAL seconds,
+# and hands over to a fresh run of itself before the 6 h job limit.
+# The cron below is only a watchdog that restarts the chain if it ever dies.
+# To stop auto-sync: disable this workflow (Actions > ticker > ... > Disable).
+name: ticker
+
+on:
+  schedule:
+    - cron: "23 * * * *"     # watchdog (UTC, best-effort)
+  workflow_dispatch:
+    inputs:
+      chain:
+        description: "Internal: set by the previous ticker run when handing over. Leave false."
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      INTERVAL: "1800"       # seconds between syncs
+      ROUNDS: "10"           # 10 x 30 min = 5 h per run
+    steps:
+      - name: Exit if another ticker is already running
+        id: guard
+        if: ${{ !inputs.chain }}
+        run: |
+          others=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/ticker.yml/runs" -F per_page=30 \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID) | select(.status != \"completed\")] | length")
+          echo "other active ticker runs: $others"
+          if [ "$others" -gt 0 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Dispatch sync every INTERVAL seconds
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          for i in $(seq 1 "$ROUNDS"); do
+            gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref main \
+              || echo "::warning::could not dispatch sync (round $i)"
+            sleep "$INTERVAL"
+          done
+      - name: Hand over to the next ticker run
+        if: steps.guard.outputs.skip != 'true'
+        run: gh workflow run ticker.yml --repo "$GITHUB_REPOSITORY" --ref main -f chain=true

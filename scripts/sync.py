@@ -5,8 +5,8 @@ READ-ONLY sync: Xunji (训记) training + body data -> site/data/*.json
 Only calls the two read endpoints. Keys come from env (XUNJI_TRAIN_KEY,
 XUNJI_BODY_KEY) and are never printed. Response bodies are never printed
 either (the repo and its Actions logs are public); logs only show counts and
-server error messages. Only allowlisted fields are stored (notes, raw
-heart-rate series etc. are dropped).
+server error messages. Only allowlisted fields are stored (notes are dropped;
+heart rate is the API's summary plus its <=50-point bucketed curve).
 
 Usage:
   sync.py                       # today + yesterday (in $SYNC_TZ, default Asia/Singapore)
@@ -46,7 +46,8 @@ SET_KEYS = ("index", "done", "weight", "unit", "reps", "time", "timeLabel", "sel
             "setType", "rpe", "leftWeight", "rightWeight", "restSeconds")
 METRIC_KEYS = ("distance", "calories", "kcal", "workoutTime", "pace", "cadence", "bpm",
                "avgHeartRate", "maxHeartRate", "minHeartRate")
-HR_KEYS = ("avg", "max", "min", "duration")          # no raw/bucketed series
+HR_KEYS = ("avg", "max", "min", "duration", "count", "step")
+HR_SERIES_KEYS = ("values", "peak")   # <=50 bucketed-average BPM points; point N is at ~N*step s
 BODY_TYPES = ["weight", "bodyfat"]
 BODY_KEYS = ("datestr", "date", "type", "value", "unit", "time", "timestamp")
 
@@ -59,6 +60,17 @@ def pick(d, keys):
     return {k: scalar(d[k]) for k in keys if k in d and not isinstance(d[k], (dict, list))}
 
 
+def clean_hr(h):
+    if not isinstance(h, dict):
+        return None
+    out = pick(h, HR_KEYS)
+    for k in HR_SERIES_KEYS:
+        v = h.get(k)
+        if isinstance(v, list) and all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in v):
+            out[k] = v[:200]
+    return out or None
+
+
 def clean_set(s):
     if not isinstance(s, dict):
         return None
@@ -67,10 +79,9 @@ def clean_set(s):
         m = pick(s["metrics"], METRIC_KEYS)
         if m:
             out["metrics"] = m
-    if isinstance(s.get("heartRate"), dict):
-        h = pick(s["heartRate"], HR_KEYS)
-        if h:
-            out["heartRate"] = h
+    h = clean_hr(s.get("heartRate"))
+    if h:
+        out["heartRate"] = h
     if isinstance(s.get("items"), list):          # superset round
         items = []
         for it in s["items"]:
@@ -100,12 +111,15 @@ def clean_train(t, datestr):
         return None
     out = pick(t, TRAIN_KEYS)
     out["datestr"] = datestr
-    if isinstance(t.get("heartRate"), dict):
-        h = pick(t["heartRate"], HR_KEYS)
-        if h:
-            out["heartRate"] = h
+    h = clean_hr(t.get("heartRate"))
+    if h:
+        out["heartRate"] = h
     out["movements"] = [x for x in map(clean_move, t.get("movements") or []) if x]
-    return out if out["movements"] else None      # skip empty placeholder sessions
+    if not out["movements"]:
+        return None                                # empty placeholder session
+    if not out.get("start") and not any(s.get("done") for m in out["movements"] for s in m["sets"]):
+        return None                                # planned template, workout not started yet
+    return out
 
 
 # ---- HTTP -------------------------------------------------------------------
