@@ -1,0 +1,257 @@
+{
+  "res": {
+    "schema": "<masked:len=17>",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "<masked:len=13>",
+    "includeFullData": false,
+    "include_full_data": false,
+    "datestr": "2026-12-04",
+    "movementCatalogUrl": "<masked:len=32>",
+    "movement_catalog_url": "<masked:len=32>",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 15,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1796375250401,
+        "datestr": "2026-12-04",
+        "title": "周五 肩和手臂",
+        "note": "<masked:len=11>",
+        "start": 1796375393991,
+        "end": 1796377327686,
+        "started_at": 1796375393991,
+        "ended_at": 1796377327686,
+        "movements": [
+          {
+            "index": 1,
+            "name": "哑铃推肩",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "12.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "10",
+                "unit": "kg",
+                "reps": "10",
+                "time": 2,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 2,
+            "name": "侧平举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 47,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 4,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 3,
+            "name": "俯身飞鸟",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "12",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 4,
+            "name": "哑铃弯举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 5,
+            "name": "仰卧哑铃臂屈伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "8",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "8",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "success": true,
+  "res": {
+    "schema": "<masked:len=16>",
+    "schema_version": "body_open_api_v1",
+    "date_range": {
+      "start_date": "2026-11-04",
+      "end_date": "2026-12-04"
+    },
+    "types": [
+      "<masked:len=6>",
+      "<masked:len=7>"
+    ],
+    "type_metadata": {
+      "weight": {
+        "label": "<masked:len=2>",
+        "label_en": "<masked:len=11>",
+        "unit": "kg"
+      },
+      "bodyfat": {
+        "label": "<masked:len=3>",
+        "label_en": "<masked:len=13>",
+        "unit": "%"
+      }
+    },
+    "latest": {
+      "weight": {
+        "id": 16868630,
+        "datestr": "2026-12-04",
+        "type": "weight",
+        "value": 83.3,
+        "weight": 83.3,
+        "unit": "kg",
+        "label": "<masked:len=2>",
+        "label_en": "<masked:len=11>"
+      }
+    },
+    "records": [
+      {
+        "id": 16868630,
+        "datestr": "2026-12-04",
+        "type": "weight",
+        "value": 83.3,
+        "weight": 83.3,
+        "unit": "kg",
+        "label": "<masked:len=2>",
+        "label_en": "<masked:len=11>"
+      }
+    ],
+    "by_type": {
+      "weight": [
+        {
+          "id": 16868630,
+          "datestr": "2026-12-04",
+          "type": "weight",
+          "value": 83.3,
+          "weight": 83.3,
+          "unit": "kg",
+          "label": "<masked:len=2>",
+          "label_en": "<masked:len=11>"
+        }
+      ]
+    },
+    "row_count": 1,
+    "limit": 100,
+    "offset": 0,
+    "truncated": false
+  }
+}
