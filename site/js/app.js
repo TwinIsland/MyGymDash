@@ -12,7 +12,7 @@ import {
 } from './analytics.js';
 import {
   mount, hasECharts, theme, sparkline, calendarOption, volumeTrendOption, adherenceOption, liftOption,
-  cardioMiniOption, bodyOption, compositionOption, hideAllTips,
+  cardioMiniOption, bodyOption, compositionOption, hideAllTips, hrCurveOption, dispose,
 } from './charts.js';
 import { icon, autoHydrateIcons, sanitizeSvg } from './icons.js';
 
@@ -585,6 +585,11 @@ function openDetail(id) {
     ${stat('训练量', `${s.volumeKg ? nf(s.volumeKg) : '—'}<small>kg</small>`)}
     ${stat('正式组', `${sets || '—'}<small>组</small>`)}
     ${stat('平均心率', `${hr ? Math.round(hr) : '—'}<small>bpm</small>`)}</div>`;
+  // Heart-rate curve: strength sessions carry it on the train, Apple Health workouts on the set.
+  const hrInfo = s.hr?.curve ? s.hr : s.movements.flatMap((m) => m.sets).find((x) => x.hr?.curve)?.hr;
+  if (hrInfo) {
+    html += `<div class="hr-block"><div class="hr-head"><span class="eyebrow">心率</span><span class="num text-2">${[hrInfo.avg && `均 ${Math.round(hrInfo.avg)}`, hrInfo.max && `最高 ${Math.round(hrInfo.max)}`, hrInfo.min && `最低 ${Math.round(hrInfo.min)}`].filter(Boolean).join(' · ')} bpm</span></div><div class="chart chart-hr" id="hrChart" role="img" aria-label="心率曲线"></div></div>`;
+  }
   html += `<div class="eyebrow mb-2">动作 · ${s.movements.length}</div>`;
   const ms = s.movements;
   for (let i = 0; i < ms.length; i += 1) {
@@ -598,8 +603,10 @@ function openDetail(id) {
     } else html += movementHtml(ms[i]);
   }
   const bodyEl = $('#detailBody');
+  dispose($('#hrChart'));
   bodyEl.innerHTML = html;
   bodyEl.scrollTop = 0;
+  if (hrInfo) mount($('#hrChart'), hrCurveOption(hrInfo.curve, { avg: hrInfo.avg }));
   bodyEl.querySelectorAll('.day-tabs button').forEach((b) => { b.onclick = () => openDetail(b.dataset.id); });
   bodyEl.querySelectorAll('button.thumb').forEach((b) => {
     b.onclick = () => {

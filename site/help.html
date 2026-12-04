@@ -30,8 +30,12 @@
       inputEnd: 'end_date',
       maxRangeDays: '92',
       dateFormat: 'YYYY-MM-DD',
-      cron: '7,37 * * * *',
-      cronMeaning: '每 30 分钟一次（UTC 每小时的第 7 和第 37 分钟）',
+      tickerWorkflowName: 'ticker',
+      tickerWorkflowFile: '.github/workflows/ticker.yml',
+      tickerInterval: '1800',
+      tickerIntervalMeaning: '每 30 分钟同步一次',
+      tickerRounds: '10',
+      tickerWatchdogCron: '23 * * * *',
       cleanupCron: '10 16 * * *',
       cleanupLocal: '每天 00:10（新加坡时间）',
       tzVar: 'SYNC_TZ',
@@ -118,23 +122,21 @@
       <section id="schedule">
         <div class="eyebrow">03</div>
         <h2>修改自动同步的时间</h2>
-        <p>定时写在 <code data-k="syncWorkflowFile"></code> 的 <code>schedule</code> 里，当前是：</p>
-        <pre>- cron: "<span data-k="cron"></span>"</pre>
-        <p>含义：<span data-k="cronMeaning"></span>。改频率只需修改这一行（可以直接在 GitHub 网页上点文件右上角的铅笔图标编辑并提交）。</p>
-        <div class="note"><strong>cron 用的是 UTC 时间。</strong>新加坡时间（SGT）= UTC+8，所以把想要的本地时间减 8 小时再写进去；跨过零点时日期也要往前一天。</div>
+        <p>自动同步由工作流 <code data-k="tickerWorkflowName"></code>（<code data-k="tickerWorkflowFile"></code>）驱动。它启动后一直在后台运行，每隔 <code>INTERVAL</code> 秒触发一次 <code data-k="syncWorkflowName"></code>，跑满 <code>ROUNDS</code> 轮（约 5 小时）后自动启动下一轮接力。当前设置：</p>
+        <pre>INTERVAL: "<span data-k="tickerInterval"></span>"   # <span data-k="tickerIntervalMeaning"></span>
+ROUNDS: "<span data-k="tickerRounds"></span>"</pre>
+        <div class="note"><strong>为什么不用 cron：</strong>GitHub 的 <code>schedule</code> 定时触发在这个仓库上非常稀疏（实测 19 小时只触发了 1 次），不可靠。<code data-k="syncWorkflowFile"></code> 里的 cron 仍然保留，但只作补充，不要指望它准时。</div>
         <table class="tbl">
-          <thead><tr><th>想要的效果</th><th>cron（UTC）</th></tr></thead>
+          <thead><tr><th>想做什么</th><th>怎么做</th></tr></thead>
           <tbody>
-            <tr><td>当前设置</td><td><code data-k="cron"></code></td></tr>
-            <tr><td>每小时一次（第 7 分钟）</td><td><code>7 * * * *</code></td></tr>
-            <tr><td>每天 23:00 SGT（= 15:00 UTC）</td><td><code>0 15 * * *</code></td></tr>
-            <tr><td>每天 07:30 SGT（= 前一天 23:30 UTC）</td><td><code>30 23 * * *</code></td></tr>
-            <tr><td>每天 12:00 和 22:00 SGT（= 04:00、14:00 UTC）</td><td><code>0 4,14 * * *</code></td></tr>
+            <tr><td>改同步间隔</td><td>编辑 <code data-k="tickerWorkflowFile"></code>，把 <code>INTERVAL</code> 改成秒数（例如每小时一次写 <code>"3600"</code>）。想让每轮接力仍约 5 小时，可以同时把 <code>ROUNDS</code> 改成 <code>5 小时 ÷ 间隔</code>。在 GitHub 网页上点文件右上角的铅笔图标编辑并提交即可，下一次接力时生效。</td></tr>
+            <tr><td>暂停自动同步</td><td><strong>Actions</strong> → 工作流 <code data-k="tickerWorkflowName"></code> → 右上角 <strong>⋯</strong> → <kbd>Disable workflow</kbd>，再取消正在运行的那一次。手动同步（第 01、02 节）不受影响。</td></tr>
+            <tr><td>恢复自动同步</td><td>同一页面点 <kbd>Enable workflow</kbd>，然后点 <kbd>Run workflow</kbd> 立即启动（不填任何输入项）；不手动启动的话，看门狗最迟一小时左右也会把它拉起来。</td></tr>
           </tbody>
         </table>
         <ul>
-          <li>GitHub 的定时任务<strong>可能延迟</strong>几分钟到几十分钟，高峰期偶尔会跳过一次，这是正常的。避开整点（如写 7 分而不是 0 分）能稍微减少延迟。</li>
-          <li>仓库<strong>连续 60 天没有任何活动</strong>时，GitHub 会自动停用定时任务。之后到 <strong>Actions</strong> → 工作流 <code data-k="syncWorkflowName"></code> 页面点 <kbd>Enable workflow</kbd> 即可恢复。（同步提交新数据本身算作活动，所以只要一直有新训练，通常不会被停用。）</li>
+          <li><strong>看门狗：</strong><code data-k="tickerWorkflowName"></code> 自己带一个每小时的 cron（<code data-k="tickerWatchdogCron"></code>，UTC），只用来在接力意外中断时重新拉起；已经有一个在运行时，新启动的会立刻退出，不会重复同步。</li>
+          <li>仓库<strong>连续 60 天没有任何活动</strong>时，GitHub 会停用带 cron 的工作流。到 <strong>Actions</strong> 里对 <code data-k="tickerWorkflowName"></code> 点 <kbd>Enable workflow</kbd> 即可恢复。同步提交新数据本身算活动，一般不会触发。</li>
         </ul>
       </section>
 
