@@ -101,3 +101,17 @@ test('only sets ticked done count; unticked plan sets stay undone', async () => 
   assert.deepEqual(by['2026-12-04'].movements[0].sets.map((x) => x.done), [false, false]);
   assert.deepEqual(by['2026-12-01'].movements[0].sets.map((x) => x.done), [true, false]);
 });
+
+test('heart-rate curve and strength rest time from sync', async () => {
+  const { normalizeTrains } = await import('../site/js/adapter.js');
+  const { sessions: [s] } = normalizeTrains({ trains: [{
+    datestr: '2026-12-04', start: 1796375340000, end: 1796377274000,
+    heartRate: { avg: 109, max: 142, min: 74, duration: 1934, count: 367, step: 39, values: [82, 78, 97], peak: [1290, 142] },
+    movements: [{ name: '哑铃推肩', restTime: 60, sets: [{ done: true, weight: '12.5', reps: '10', time: 47 }, { done: true, weight: '12.5', reps: '10', time: 0 }] }],
+  }] });
+  assert.equal(s.hr.avg, 109);
+  assert.deepEqual(s.hr.curve, { step: 39, values: [82, 78, 97], peak: { t: 1290, bpm: 142 }, durationS: 1934 });
+  assert.equal(s.movements[0].restPresetS, 60);
+  assert.deepEqual(s.movements[0].sets.map((x) => [x.restS, x.durationS]), [[47, null], [null, null]]);
+  assert.equal(s.durationS, 1934);
+});

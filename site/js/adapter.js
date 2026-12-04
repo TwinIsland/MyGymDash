@@ -24,7 +24,8 @@
 //  A4  set.dropSets[] entries are {weight, reps, unit?}.
 //  A5  unit missing => kg. "lb"/"lbs"/"磅" => pounds (converted with 0.45359237).
 //  A6  set.selfWeight: true (body-weight movement, weight = added load) or a number (body weight in kg).
-//  A7  set.time: seconds (confirmed for cardio sets); a number > 1e9 would be read as a timestamp.
+//  A7  set.time: seconds. Cardio: duration. Strength: rest actually taken after the set (0 = none),
+//      stored as restS. movement.restTime is the preset rest. A number > 1e9 would be a timestamp.
 //  A8  Cardio: movement.cardio === true, a recordPreset, exetype/type matching CARDIO_TYPE_RE, an
 //      English Apple Health activity name (APPLE_ACTIVITIES), or metrics with distance/duration/kcal
 //      and no weight×reps. Metric keys are matched by the alias lists below.
@@ -141,7 +142,7 @@ function parsePace(v) {
   return n === null ? null : n < 30 ? n * 60 : n;
 }
 
-/** ASSUMPTION A10: number | {avg,max,min} | array of samples -> {avg,max,min} | null */
+/** ASSUMPTION A10: number | {avg,max,min[,step,values,peak,duration]} | array of samples -> {avg,max,min[,curve]} | null */
 export function parseHeartRate(v) {
   if (v === null || v === undefined || v === '') return null;
   if (typeof v === 'number' || typeof v === 'string') {
@@ -161,6 +162,18 @@ export function parseHeartRate(v) {
       min: pick('min', 'minimum', 'minHeartRate', 'min_hr'),
     };
     if (!out.avg && Array.isArray(v.samples)) return parseHeartRate(v.samples);
+    // Curve from sync: values[] = bucket-average BPM, point N at ~N*step seconds; peak = [offsetS, bpm].
+    const step = num(v.step);
+    const values = Array.isArray(v.values) ? v.values.map(num) : [];
+    if (step > 0 && values.some((x) => x > 0)) {
+      out.curve = {
+        step,
+        values,
+        peak: Array.isArray(v.peak) && num(v.peak[1]) ? { t: num(v.peak[0]) ?? 0, bpm: num(v.peak[1]) } : null,
+        durationS: num(v.duration),
+      };
+      out.avg ??= Math.round(values.filter((x) => x > 0).reduce((a, b) => a + b, 0) / values.filter((x) => x > 0).length);
+    }
     return out.avg || out.max ? out : null;
   }
   return null;
@@ -332,6 +345,8 @@ function normMovement(m, i, warnings, where, trainHr) {
     || CARDIO_TYPE_RE.test(String(m.exetype ?? '')) || CARDIO_TYPE_RE.test(String(m.type ?? ''))
     || (Boolean(apple) && !hasLoad)
     || (!hasLoad && (Boolean(topMetrics) || setsHaveCardio));
+  // Strength sets: set.time is the rest actually taken after the set (seconds, 0 = none), not a duration.
+  if (!isCardio) for (const x of sets) { x.restS = x.durationS > 0 ? x.durationS : null; x.durationS = null; }
   let cardio = isCardio
     ? mergeCardio([topMetrics, ...sets.filter((s) => s.done).map((s) => s.metrics)])
     : null;
@@ -348,6 +363,7 @@ function normMovement(m, i, warnings, where, trainHr) {
     rawName,
     type: m.type ?? null,
     difficulty: num(m.difficulty),
+    restPresetS: num(m.restTime),
     preset,
     isCardio,
     groupId: m.group ?? m.supersetId ?? m.superset_id ?? m.groupId ?? null,

@@ -378,6 +378,37 @@ export function cardioMiniOption({ x, values, kind = 'bar', unit, color, label, 
   };
 }
 
+// ---------- heart-rate curve (session detail) ----------
+
+export function hrCurveOption(curve, { avg = null } = {}) {
+  const t = theme();
+  const a = ax(t);
+  const data = curve.values.map((v, i) => [i * curve.step / 60, v > 0 ? v : null]);
+  const mmss = (min) => { const s = Math.round(min * 60); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+  const series = [{
+    type: 'line', data, symbol: 'none', connectNulls: true, smooth: 0.25,
+    lineStyle: { color: t.bad, width: 1.5 },
+    areaStyle: { color: { type: 'linear', x: 0, y: 0, x2: 0, y2: 1, colorStops: [{ offset: 0, color: 'rgba(229,77,46,.22)' }, { offset: 1, color: 'rgba(229,77,46,0)' }] } },
+    markLine: avg ? { silent: true, symbol: 'none', label: { position: 'insideEndTop', color: t.text2, fontSize: 10, fontFamily: t.mono, formatter: `均 ${Math.round(avg)}` }, lineStyle: { color: t.faint, type: [3, 3], width: 1 }, data: [{ yAxis: avg }] } : undefined,
+  }];
+  if (curve.peak) {
+    series.push({ type: 'scatter', data: [[curve.peak.t / 60, curve.peak.bpm]], symbol: 'rect', symbolSize: 6, itemStyle: { color: t.bad }, z: 5,
+      label: { show: true, position: 'top', color: t.text, fontSize: 10, fontFamily: t.mono, formatter: `峰 ${Math.round(curve.peak.bpm)}` } });
+  }
+  return {
+    ...base(t),
+    grid: { top: 18, left: 2, right: 10, bottom: 2, containLabel: true },
+    xAxis: { type: 'value', ...a, min: 0, max: (v) => v.max, splitLine: { show: false }, axisLabel: { ...a.axisLabel, formatter: (v) => `${Math.round(v)}′` } },
+    yAxis: yAx(t, { scale: true, splitNumber: 3 }),
+    tooltip: tooltip(t, {
+      trigger: 'axis',
+      axisPointer: { type: 'line', lineStyle: { color: t.faint, width: 1 } },
+      formatter: (ps) => { const p = ps.find((x) => x.seriesType === 'line') || ps[0]; return p?.value?.[1] ? tipHead(t, mmss(p.value[0])) + tipRow(t.bad, '心率', `${Math.round(p.value[1])} bpm`) : ''; },
+    }),
+    series,
+  };
+}
+
 // ---------- body ----------
 
 export function bodyOption(b, { compact }) {
