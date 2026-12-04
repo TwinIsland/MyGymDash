@@ -31,9 +31,6 @@
 //      Strength exetype values are unknown; they are not used for anything.
 //  A9  A plain "duration" number without unit: > 600 => seconds, otherwise minutes.
 //  A10 Heart rate: number (avg), {avg,max,min} (aliases ok), or an array of numbers/{bpm|value}.
-//  A12 A past or same-day session in which NO set is ticked "done" (训记 lets you log a workout
-//      afterwards without ticking each set) is treated as fully performed. As soon as any set is
-//      ticked, the per-set flags are used as-is. Future-dated sessions are left alone (plans).
 //  A11 Body record types: /weight|体重/ => weight, /fat|体脂/ => bodyfat. Body fat < 1 without
 //      a "%" unit is treated as a fraction.
 
@@ -255,8 +252,7 @@ function normLoad(o, fallbackUnit) {
   return { weight, unit, weightKg: weight === null ? null : toKg(weight, unit), reps: num(o.reps ?? o.count) };
 }
 
-const isDone = (v) => v !== false && v !== 0 && v !== 'false'; // missing => treated as done
-function normSet(s, i, warnings, where, forceDone = false) {
+function normSet(s, i, warnings, where) {
   if (!isObj(s)) { warnings.push(`${where}: set #${i + 1} is not an object`); return null; }
   const kind = classifySetType(s.setType, s);
   if (kind === 'unknown') warnings.push(`${where}: unknown setType ${JSON.stringify(s.setType)}`);
@@ -273,7 +269,7 @@ function normSet(s, i, warnings, where, forceDone = false) {
   const metrics = readMetrics(s.metrics);
   return {
     index: i,
-    done: forceDone || isDone(s.done),
+    done: s.done !== false && s.done !== 0 && s.done !== 'false', // missing => treated as done
     kind,
     rawType: s.setType ?? null,
     ...load,
@@ -294,11 +290,11 @@ function normSet(s, i, warnings, where, forceDone = false) {
       source: metrics?.source ?? null,
     } : null,
     // ASSUMPTION A4
-    drops: arr(s.dropSets).filter(isObj).map((d) => ({ ...normLoad(d, load.unit), done: forceDone || d.done !== false })),
+    drops: arr(s.dropSets).filter(isObj).map((d) => ({ ...normLoad(d, load.unit), done: d.done !== false })),
     // ASSUMPTION A3
     partners: arr(s.items).filter(isObj).map((p) => {
       const ps = isObj(p.set) ? p.set : p;
-      return { name: p.name ? String(p.name) : null, ...normLoad(ps, load.unit), done: forceDone || ps.done !== false };
+      return { name: p.name ? String(p.name) : null, ...normLoad(ps, load.unit), done: ps.done !== false };
     }),
   };
 }
@@ -319,13 +315,13 @@ export const APPLE_ACTIVITIES = {
   'cooldown': '放松', 'other': '其他运动',
 };
 
-function normMovement(m, i, warnings, where, trainHr, forceDone = false) {
+function normMovement(m, i, warnings, where, trainHr) {
   if (!isObj(m)) { warnings.push(`${where}: movement #${i + 1} is not an object`); return null; }
   const rawName = String(m.name ?? m.title ?? '').trim();
   const apple = APPLE_ACTIVITIES[rawName.toLowerCase()];
   const name = apple || rawName || '未命名动作';
   const w = `${where} › ${name}`;
-  const sets = arr(m.sets).map((s, j) => normSet(s, j, warnings, w, forceDone)).filter(Boolean);
+  const sets = arr(m.sets).map((s, j) => normSet(s, j, warnings, w)).filter(Boolean);
   if (m.sets !== undefined && !Array.isArray(m.sets)) warnings.push(`${w}: sets is not an array`);
   const preset = m.recordPreset ? String(m.recordPreset) : null;
   const topMetrics = readMetrics(m.metrics);
@@ -368,10 +364,7 @@ function normTrain(t, i, warnings) {
   if (!datestr) { warnings.push(`train #${i + 1} (${t.title ?? t.localid ?? '?'}) has no datestr/start — skipped`); return null; }
   const where = `${datestr} ${t.title ?? ''}`.trim();
   const hr = parseHeartRate(t.heartRate ?? t.heart_rate);
-  // ASSUMPTION A12
-  const rawSets = arr(t.movements).filter(isObj).flatMap((m) => arr(m.sets).filter(isObj));
-  const unticked = rawSets.length > 0 && rawSets.every((x) => !isDone(x.done)) && datestr <= dateInTZ(new Date());
-  const movements = arr(t.movements).map((m, j) => normMovement(m, j, warnings, where, hr, unticked)).filter(Boolean);
+  const movements = arr(t.movements).map((m, j) => normMovement(m, j, warnings, where, hr)).filter(Boolean);
   let durationS = start && end ? (end - start) / 1000 : null;
   if (durationS !== null && (durationS <= 0 || durationS > 12 * 3600)) durationS = null;
   if (durationS === null) {
@@ -390,7 +383,6 @@ function normTrain(t, i, warnings) {
     color: /^#[0-9a-f]{3,8}$/i.test(String(t.trainColor ?? '')) ? t.trainColor : null,
     kind: nStrength && nCardio ? 'mixed' : nCardio ? 'cardio' : 'strength',
     hr,
-    unticked,
     isRest: !movements.length || /休息/.test(String(t.title ?? '')),
     movements,
   };
