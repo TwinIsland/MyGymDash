@@ -1,5 +1,12 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-03T16:52:52Z",
- "records": []
+ "generated_at": "2026-12-04T11:56:01Z",
+ "records": [
+  {
+   "datestr": "2026-12-04",
+   "type": "weight",
+   "value": 83.3,
+   "unit": "kg"
+  }
+ ]
 }
