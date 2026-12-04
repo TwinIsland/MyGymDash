@@ -89,3 +89,18 @@ test('body composition pairing', () => {
   const pairs = M.pairComposition([{ datestr: '2026-11-01', value: 80 }], [{ datestr: '2026-11-02', value: 20 }, { datestr: '2026-11-20', value: 19 }]);
   assert.equal(pairs.length, 1);
 });
+
+test('a logged session with no ticked sets counts as performed (A12)', async () => {
+  const { normalizeTrains } = await import('../site/js/adapter.js');
+  const set = (done) => ({ done, weight: '12', reps: '10' });
+  const { sessions } = normalizeTrains({ trains: [
+    { datestr: '2026-12-04', title: '肩和手臂', start: 0, end: 0, movements: [{ name: '哑铃推肩', sets: [set(false), set(false)] }] },
+    { datestr: '2026-12-01', movements: [{ name: '卧推', sets: [set(true), set(false)] }] },
+    { datestr: '2099-01-01', movements: [{ name: '卧推', sets: [set(false)] }] },
+  ] });
+  const by = Object.fromEntries(sessions.map((s) => [s.datestr, s]));
+  assert.deepEqual(by['2026-12-04'].movements[0].sets.map((x) => x.done), [true, true]);
+  assert.equal(by['2026-12-04'].unticked, true);
+  assert.deepEqual(by['2026-12-01'].movements[0].sets.map((x) => x.done), [true, false]);
+  assert.deepEqual(by['2099-01-01'].movements[0].sets.map((x) => x.done), [false]);
+});

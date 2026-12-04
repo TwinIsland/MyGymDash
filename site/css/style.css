@@ -175,7 +175,7 @@ main { padding-bottom: var(--s8); }
 .seg button[aria-pressed="true"] { background: var(--sand-12); color: var(--sand-1); }
 
 /* ---------- charts ---------- */
-.chart { width: 100%; height: 280px; }
+.chart { width: 100%; height: 280px; position: relative; z-index: 0; isolation: isolate; } /* own stacking context: a chart tooltip can never float above the nav, drawer or modal */
 .chart-cal { height: 196px; }
 @media (max-width: 575.98px) { .chart { height: 240px; } .chart-cal { height: 210px; } }
 .state { display: grid; place-items: center; text-align: center; color: var(--text-2); font-size: 13.5px; min-height: 180px; border: 1px dashed var(--border); padding: var(--s3); }
@@ -538,3 +538,14 @@ button.thumb { cursor: zoom-in; }
   .lift-row { grid-template-columns: 1fr 2fr; gap: 8px; }
   .set-actions .btn-export, .set-actions .btn-ghost { flex: 1 1 0; }
 }
+
+/* ---------- overlay scroll lock ---------- */
+/* html has overflow-x: clip, so Bootstrap's body{overflow:hidden} no longer reaches the viewport; lock html too. */
+/* Mobile browsers (iOS, in-app webviews) still pan an overflow:hidden page, so the body is pinned in place
+   (position: fixed, offset by the saved scroll position) while an overlay is open. */
+html.scroll-lock { overflow: hidden; }
+@media (pointer: coarse) {
+  html.scroll-lock body { position: fixed; top: var(--lock-top, 0); left: 0; right: 0; width: 100%; overscroll-behavior: none; }
+}
+.offcanvas-body, .modal { overscroll-behavior: contain; }
+.offcanvas-backdrop, .modal-backdrop { touch-action: none; }

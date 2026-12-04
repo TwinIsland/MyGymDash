@@ -569,6 +569,7 @@ let offcanvas = null;
 function openDetail(id) {
   const s = S.byId.get(id);
   if (!s) return;
+  hideAllTips();
   const sameDay = S.daily.get(s.datestr)?.sessions || [s];
   const el = $('#detail');
   $('#detailTitle').innerHTML = `<span class="dot" style="background:${s.color || 'var(--gold-9)'}"></span>${esc(s.title)}`;
@@ -688,6 +689,22 @@ function closeOverlays() {
   offcanvas?.hide();
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) hideAllTips(); });
+// Opening the drawer or a modal: drop any chart tooltip and freeze the page underneath (iOS included).
+let lockY = 0;
+document.addEventListener('show.bs.offcanvas', hideAllTips);
+document.addEventListener('show.bs.modal', hideAllTips);
+for (const ev of ['show.bs.offcanvas', 'show.bs.modal']) document.addEventListener(ev, () => {
+  if (document.documentElement.classList.contains('scroll-lock')) return;
+  lockY = scrollY;
+  document.documentElement.style.setProperty('--lock-top', `${-lockY}px`);
+  document.documentElement.classList.add('scroll-lock');
+});
+for (const ev of ['hidden.bs.offcanvas', 'hidden.bs.modal']) document.addEventListener(ev, () => {
+  if (document.querySelector('.offcanvas.show, .offcanvas.showing, .modal.show')) return; // another overlay is still open
+  document.documentElement.classList.remove('scroll-lock');
+  document.documentElement.style.removeProperty('--lock-top');
+  scrollTo({ top: lockY, behavior: 'instant' });
+});
 
 function setupNavSpy() {
   // Scroll-position spy: the active link is the last visible section whose top has passed
