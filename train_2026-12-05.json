@@ -1,0 +1,276 @@
+{
+  "res": {
+    "schema": "<masked:len=17>",
+    "schema_version": "train_open_api_v2",
+    "version": 2,
+    "mode": "<masked:len=13>",
+    "includeFullData": false,
+    "include_full_data": false,
+    "datestr": "2026-12-05",
+    "movementCatalogUrl": "<masked:len=32>",
+    "movement_catalog_url": "<masked:len=32>",
+    "limits": {
+      "maxTrainsPerDay": 4,
+      "maxMovesPerTrain": 40,
+      "maxSetsPerMove": 60,
+      "maxWriteMovesPerTrain": 15,
+      "maxWriteSetsPerMove": 20,
+      "maxPayloadBytes": 131072,
+      "maxResponseBytes": 196608,
+      "readRateLimitSeconds": 15,
+      "readRateLimitSecondsLight": 15,
+      "readRateLimitSecondsFull": 30,
+      "writeRateLimitSeconds": 45
+    },
+    "truncated": false,
+    "trains": [
+      {
+        "localid": 1796456150272,
+        "datestr": "2026-12-05",
+        "title": "周六 全身",
+        "note": "<masked:len=11>",
+        "start": 1796456194198,
+        "end": 1796458299162,
+        "started_at": 1796456194198,
+        "ended_at": 1796458299162,
+        "movements": [
+          {
+            "index": 1,
+            "name": "哑铃酒杯深蹲",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "15",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 2,
+            "name": "哑铃卧推",
+            "type": "胸",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "10",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "10",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "10",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 3,
+            "name": "哑铃划船",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 4,
+            "name": "宽距高位下拉",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "40",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "33",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "33",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 5,
+            "name": "锤式弯举",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "7.5",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          },
+          {
+            "index": 6,
+            "name": "绳索臂屈伸",
+            "type": "",
+            "exetype": "",
+            "sets": [
+              {
+                "index": 1,
+                "done": true,
+                "weight": "15",
+                "unit": "kg",
+                "reps": "10",
+                "time": 32,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 2,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "10",
+                "time": 60,
+                "timeLabel": "",
+                "selfWeight": false
+              },
+              {
+                "index": 3,
+                "done": true,
+                "weight": "20",
+                "unit": "kg",
+                "reps": "10",
+                "time": 0,
+                "timeLabel": "",
+                "selfWeight": false
+              }
+            ],
+            "truncated": false
+          }
+        ],
+        "truncated": false
+      }
+    ]
+  }
+}
