@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-07T16:33:56Z",
+ "generated_at": "2026-12-08T13:35:34Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -1680,6 +1680,454 @@
        "index": 3,
        "done": true,
        "weight": "8",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 5947085045328865,
+   "datestr": "2026-12-07",
+   "title": "步行",
+   "start": 1796654380329,
+   "end": 1796657786374,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3406,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "4.37",
+        "calories": "272",
+        "workoutTime": "3406.045373916626",
+        "avgHeartRate": "111",
+        "maxHeartRate": "125",
+        "minHeartRate": "95"
+       },
+       "heartRate": {
+        "avg": 111,
+        "max": 125,
+        "min": 95,
+        "duration": 3406,
+        "count": 682,
+        "step": 69,
+        "values": [
+         99,
+         100,
+         102,
+         103,
+         106,
+         105,
+         109,
+         109,
+         110,
+         110,
+         110,
+         111,
+         114,
+         110,
+         110,
+         113,
+         110,
+         111,
+         109,
+         112,
+         113,
+         116,
+         111,
+         113,
+         113,
+         114,
+         109,
+         108,
+         109,
+         109,
+         109,
+         108,
+         108,
+         114,
+         108,
+         110,
+         111,
+         115,
+         118,
+         120,
+         113,
+         114,
+         112,
+         111,
+         113,
+         117,
+         117,
+         116,
+         106,
+         107
+        ],
+        "peak": [
+         1450,
+         125
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 6177494050527076,
+   "datestr": "2026-12-08",
+   "title": "步行",
+   "start": 1796731530955,
+   "end": 1796735551306,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3881,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "5.88",
+        "calories": "338",
+        "workoutTime": "3881.292344093323",
+        "avgHeartRate": "100",
+        "maxHeartRate": "127",
+        "minHeartRate": "76"
+       },
+       "heartRate": {
+        "avg": 100,
+        "max": 127,
+        "min": 76,
+        "duration": 3881,
+        "count": 803,
+        "step": 78,
+        "values": [
+         88,
+         86,
+         88,
+         89,
+         89,
+         88,
+         88,
+         92,
+         110,
+         110,
+         109,
+         102,
+         97,
+         93,
+         98,
+         96,
+         100,
+         100,
+         101,
+         102,
+         107,
+         113,
+         107,
+         117,
+         98,
+         108,
+         106,
+         104,
+         103,
+         105,
+         102,
+         101,
+         99,
+         96,
+         100,
+         101,
+         102,
+         101,
+         101,
+         97,
+         100,
+         101,
+         101,
+         99,
+         101,
+         102,
+         111,
+         109,
+         99,
+         103
+        ],
+        "peak": [
+         1805,
+         127
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 1796735624544,
+   "datestr": "2026-12-08",
+   "title": "周二 背和二头",
+   "start": 1796735803266,
+   "end": 1796736828253,
+   "movements": [
+    {
+     "index": 1,
+     "name": "宽距高位下拉",
+     "type": "",
+     "exetype": "",
+     "difficulty": "normal",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": true,
+       "weight": "35",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "name": "坐姿划船",
+     "type": "",
+     "exetype": "",
+     "difficulty": "normal",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "30",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "name": "俯卧哑铃划船",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "8",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "8",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "name": "哑铃弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "name": "上斜锤式弯举",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "9",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "9",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "9",
        "unit": "kg",
        "reps": "10",
        "time": 0,
