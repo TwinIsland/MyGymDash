@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-08T13:35:34Z",
+ "generated_at": "2026-12-08T14:05:36Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -1899,7 +1899,19 @@
    "datestr": "2026-12-08",
    "title": "周二 背和二头",
    "start": 1796735803266,
-   "end": 1796736828253,
+   "end": 1796737556513,
+   "heartRate": {
+    "avg": 123,
+    "max": 158,
+    "min": 94,
+    "duration": 1753,
+    "count": 290,
+    "step": 36,
+    "peak": [
+     619,
+     158
+    ]
+   },
    "movements": [
     {
      "index": 1,
@@ -2010,6 +2022,7 @@
      "name": "俯卧哑铃划船",
      "type": "",
      "exetype": "",
+     "difficulty": "normal",
      "restTime": 60,
      "sets": [
       {
@@ -2042,7 +2055,7 @@
        "weight": "8",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -2055,14 +2068,15 @@
      "name": "哑铃弯举",
      "type": "",
      "exetype": "",
+     "difficulty": "normal",
      "sets": [
       {
        "index": 1,
-       "done": false,
-       "weight": "10",
+       "done": true,
+       "weight": "8",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -2070,11 +2084,11 @@
       },
       {
        "index": 2,
-       "done": false,
-       "weight": "10",
+       "done": true,
+       "weight": "8",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -2082,11 +2096,11 @@
       },
       {
        "index": 3,
-       "done": false,
-       "weight": "10",
+       "done": true,
+       "weight": "8",
        "unit": "kg",
-       "reps": "10",
-       "time": 0,
+       "reps": "6",
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -2099,14 +2113,15 @@
      "name": "上斜锤式弯举",
      "type": "",
      "exetype": "",
+     "restTime": 60,
      "sets": [
       {
        "index": 1,
-       "done": false,
-       "weight": "9",
+       "done": true,
+       "weight": "4",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -2114,11 +2129,11 @@
       },
       {
        "index": 2,
-       "done": false,
-       "weight": "9",
+       "done": true,
+       "weight": "4",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -2126,8 +2141,8 @@
       },
       {
        "index": 3,
-       "done": false,
-       "weight": "9",
+       "done": true,
+       "weight": "4",
        "unit": "kg",
        "reps": "10",
        "time": 0,
