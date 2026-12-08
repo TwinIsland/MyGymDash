@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-08T14:05:36Z",
+ "generated_at": "2026-12-08T14:35:37Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -1905,10 +1905,10 @@
     "max": 158,
     "min": 94,
     "duration": 1753,
-    "count": 290,
+    "count": 296,
     "step": 36,
     "peak": [
-     619,
+     696,
      158
     ]
    },
