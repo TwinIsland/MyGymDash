@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-11T09:41:01Z",
+ "generated_at": "2026-12-11T15:11:22Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -2917,6 +2917,107 @@
        "selfWeight": false,
        "setType": "",
        "rpe": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 4911993082736753,
+   "datestr": "2026-12-11",
+   "title": "步行",
+   "start": 1796987982085,
+   "end": 1796991137888,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 3155,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "4.64",
+        "calories": "330",
+        "workoutTime": "3155.8029420375824",
+        "avgHeartRate": "115",
+        "maxHeartRate": "132",
+        "minHeartRate": "95"
+       },
+       "heartRate": {
+        "avg": 115,
+        "max": 132,
+        "min": 95,
+        "duration": 3155,
+        "count": 631,
+        "step": 64,
+        "values": [
+         100,
+         102,
+         106,
+         106,
+         105,
+         103,
+         110,
+         107,
+         107,
+         112,
+         114,
+         113,
+         112,
+         112,
+         112,
+         113,
+         116,
+         117,
+         119,
+         117,
+         115,
+         119,
+         118,
+         119,
+         119,
+         118,
+         110,
+         114,
+         114,
+         117,
+         117,
+         116,
+         115,
+         115,
+         114,
+         114,
+         117,
+         117,
+         118,
+         119,
+         119,
+         128,
+         129,
+         121,
+         118,
+         119,
+         119,
+         127,
+         125,
+         128
+        ],
+        "peak": [
+         2667,
+         132
+        ]
+       }
       }
      ]
     }
