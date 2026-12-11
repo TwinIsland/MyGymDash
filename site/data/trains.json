@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-09T14:07:32Z",
+ "generated_at": "2026-12-11T08:40:47Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -2501,6 +2501,365 @@
        "weight": "20",
        "unit": "kg",
        "reps": "12",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 7920016917324215,
+   "datestr": "2026-12-10",
+   "title": "步行",
+   "start": 1796902457002,
+   "end": 1796907122619,
+   "movements": [
+    {
+     "index": 1,
+     "name": "Walking",
+     "type": "",
+     "exetype": "cardio",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "",
+       "unit": "",
+       "reps": "",
+       "time": 4622,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": "",
+       "metrics": {
+        "distance": "6.22",
+        "calories": "380",
+        "workoutTime": "4622.226739883423",
+        "avgHeartRate": "103",
+        "maxHeartRate": "128",
+        "minHeartRate": "80"
+       },
+       "heartRate": {
+        "avg": 103,
+        "max": 128,
+        "min": 80,
+        "duration": 4622,
+        "count": 931,
+        "step": 93,
+        "values": [
+         88,
+         86,
+         87,
+         88,
+         94,
+         93,
+         112,
+         114,
+         111,
+         108,
+         103,
+         102,
+         101,
+         101,
+         102,
+         103,
+         104,
+         103,
+         109,
+         108,
+         108,
+         113,
+         107,
+         110,
+         114,
+         116,
+         105,
+         104,
+         101,
+         98,
+         101,
+         102,
+         101,
+         100,
+         97,
+         101,
+         99,
+         102,
+         99,
+         98,
+         96,
+         106,
+         108,
+         109,
+         106,
+         99,
+         107,
+         100,
+         109,
+         107
+        ],
+        "peak": [
+         2317,
+         128
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 1796978125239,
+   "datestr": "2026-12-11",
+   "title": "周五 肩和手臂",
+   "start": 1796978190666,
+   "end": 1796978364220,
+   "movements": [
+    {
+     "index": 1,
+     "name": "哑铃推肩",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "12.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": false,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "name": "侧平举",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": false,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "name": "俯身飞鸟",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "13",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "name": "哑铃弯举",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "7.5",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "name": "仰卧哑铃臂屈伸",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "8",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "8",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "5",
+       "unit": "kg",
+       "reps": "11",
        "time": 0,
        "timeLabel": "",
        "selfWeight": false,
