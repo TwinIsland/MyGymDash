@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-12T05:42:23Z",
+ "generated_at": "2026-12-12T06:12:24Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -3028,7 +3028,71 @@
    "datestr": "2026-12-12",
    "title": "周六 全身",
    "start": 1797050970896,
-   "end": 1797054070562,
+   "end": 1797054817997,
+   "heartRate": {
+    "avg": 118,
+    "max": 154,
+    "min": 92,
+    "duration": 3847,
+    "count": 769,
+    "step": 77,
+    "values": [
+     122,
+     140,
+     135,
+     125,
+     120,
+     131,
+     110,
+     118,
+     104,
+     104,
+     117,
+     104,
+     102,
+     120,
+     97,
+     113,
+     110,
+     99,
+     98,
+     109,
+     125,
+     124,
+     102,
+     95,
+     124,
+     98,
+     96,
+     94,
+     116,
+     128,
+     123,
+     123,
+     134,
+     115,
+     113,
+     142,
+     129,
+     122,
+     130,
+     142,
+     131,
+     130,
+     126,
+     130,
+     111,
+     119,
+     119,
+     116,
+     119,
+     124
+    ],
+    "peak": [
+     211,
+     154
+    ]
+   },
    "movements": [
     {
      "index": 1,
@@ -3077,6 +3141,51 @@
     },
     {
      "index": 2,
+     "name": "站姿哑铃提踵",
+     "type": "",
+     "exetype": "",
+     "difficulty": "normal",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "18",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": true,
+       "weight": "18",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": true,
+       "weight": "18",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 3,
      "name": "器械推胸",
      "type": "",
      "exetype": "",
@@ -3121,7 +3230,7 @@
      ]
     },
     {
-     "index": 3,
+     "index": 4,
      "name": "哑铃划船",
      "type": "",
      "exetype": "",
@@ -3166,7 +3275,7 @@
      ]
     },
     {
-     "index": 4,
+     "index": 5,
      "name": "宽距高位下拉",
      "type": "",
      "exetype": "",
@@ -3211,7 +3320,7 @@
      ]
     },
     {
-     "index": 5,
+     "index": 6,
      "name": "锤式弯举",
      "type": "",
      "exetype": "",
@@ -3256,7 +3365,7 @@
      ]
     },
     {
-     "index": 6,
+     "index": 7,
      "name": "绳索臂屈伸",
      "type": "",
      "exetype": "",
