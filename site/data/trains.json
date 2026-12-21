@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-21T12:38:39Z",
+ "generated_at": "2026-12-21T13:08:39Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -5052,7 +5052,7 @@
    "datestr": "2026-12-21",
    "title": "周一 胸和三头",
    "start": 1797854849048,
-   "end": 1797856591773,
+   "end": 1797857055577,
    "movements": [
     {
      "index": 1,
@@ -5223,11 +5223,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "15",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5235,11 +5235,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "15",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5255,11 +5255,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
-       "weight": "9",
+       "done": true,
+       "weight": "10",
        "unit": "kg",
-       "reps": "10",
-       "time": 0,
+       "reps": "12",
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5267,10 +5267,10 @@
       },
       {
        "index": 2,
-       "done": false,
-       "weight": "9",
+       "done": true,
+       "weight": "10",
        "unit": "kg",
-       "reps": "10",
+       "reps": "12",
        "time": 0,
        "timeLabel": "",
        "selfWeight": false,
@@ -5280,9 +5280,9 @@
       {
        "index": 3,
        "done": false,
-       "weight": "9",
+       "weight": "10",
        "unit": "kg",
-       "reps": "10",
+       "reps": "12",
        "time": 0,
        "timeLabel": "",
        "selfWeight": false,
