@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-23T09:43:02Z",
+ "generated_at": "2026-12-23T10:12:49Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -5625,7 +5625,7 @@
    "datestr": "2026-12-23",
    "title": "周三 腿",
    "start": 1798018917642,
-   "end": 1798018918277,
+   "end": 1798020635515,
    "movements": [
     {
      "index": 1,
@@ -5640,7 +5640,7 @@
        "weight": "25",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5648,11 +5648,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "25",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5660,11 +5660,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "25",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5672,11 +5672,11 @@
       },
       {
        "index": 4,
-       "done": false,
+       "done": true,
        "weight": "25",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5692,11 +5692,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5704,11 +5704,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5716,11 +5716,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5736,11 +5736,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
        "reps": "11",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5748,11 +5748,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
        "reps": "11",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5760,11 +5760,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
        "reps": "11",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -5774,6 +5774,51 @@
     },
     {
      "index": 4,
+     "name": "站姿哑铃提踵",
+     "type": "",
+     "exetype": "",
+     "difficulty": "normal",
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "40",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 5,
      "name": "坐姿腿屈伸",
      "type": "",
      "exetype": "",
@@ -5818,7 +5863,7 @@
      ]
     },
     {
-     "index": 5,
+     "index": 6,
      "name": "腿弯举",
      "type": "",
      "exetype": "",
@@ -5862,7 +5907,7 @@
      ]
     },
     {
-     "index": 6,
+     "index": 7,
      "name": "器械卷腹",
      "type": "",
      "exetype": "",
