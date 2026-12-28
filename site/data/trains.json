@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-26T07:56:53Z",
+ "generated_at": "2026-12-28T04:00:29Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -6627,6 +6627,250 @@
        "unit": "kg",
        "reps": "10",
        "time": 60,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "localid": 1798430124243,
+   "datestr": "2026-12-28",
+   "title": "周一 胸和三头",
+   "start": 1798430277188,
+   "end": 1798430277826,
+   "movements": [
+    {
+     "index": 1,
+     "name": "哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": true,
+       "weight": "14",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "14",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "14",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 4,
+       "done": false,
+       "weight": "14",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "name": "上斜哑铃卧推",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "10",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "name": "绳索夹胸",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "25",
+       "unit": "kg",
+       "reps": "11",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "name": "绳索臂屈伸",
+     "type": "",
+     "exetype": "",
+     "restTime": 60,
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "17.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "17.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "17.5",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "name": "哑铃过头臂屈伸",
+     "type": "",
+     "exetype": "",
+     "sets": [
+      {
+       "index": 1,
+       "done": false,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 2,
+       "done": false,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
+       "timeLabel": "",
+       "selfWeight": false,
+       "setType": "",
+       "rpe": ""
+      },
+      {
+       "index": 3,
+       "done": false,
+       "weight": "11",
+       "unit": "kg",
+       "reps": "10",
+       "time": 0,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
