@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-28T05:00:34Z",
+ "generated_at": "2026-12-28T05:30:34Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -6641,7 +6641,19 @@
    "datestr": "2026-12-28",
    "title": "周一 胸和三头",
    "start": 1798430277188,
-   "end": 1798432844532,
+   "end": 1798435579358,
+   "heartRate": {
+    "avg": 113,
+    "max": 157,
+    "min": 83,
+    "duration": 5302,
+    "count": 852,
+    "step": 107,
+    "peak": [
+     2511,
+     157
+    ]
+   },
    "movements": [
     {
      "index": 1,
@@ -6870,7 +6882,7 @@
        "weight": "10",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
