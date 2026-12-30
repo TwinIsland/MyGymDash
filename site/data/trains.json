@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2026-12-30T09:35:01Z",
+ "generated_at": "2026-12-30T10:05:12Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -7207,7 +7207,7 @@
    "datestr": "2026-12-30",
    "title": "周三 腿",
    "start": 1798622425773,
-   "end": 1798622973309,
+   "end": 1798625045729,
    "movements": [
     {
      "index": 1,
@@ -7272,6 +7272,8 @@
      "name": "哑铃箭步蹲",
      "type": "腿",
      "exetype": "",
+     "difficulty": "normal",
+     "restTime": 60,
      "sets": [
       {
        "index": 1,
@@ -7287,11 +7289,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7299,11 +7301,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7319,11 +7321,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
-       "reps": "11",
-       "time": 0,
+       "reps": "10",
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7331,11 +7333,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
-       "reps": "11",
-       "time": 0,
+       "reps": "10",
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7343,11 +7345,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
-       "reps": "11",
-       "time": 0,
+       "reps": "10",
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7363,11 +7365,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "40",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7375,11 +7377,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "40",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7387,11 +7389,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "40",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7408,7 +7410,7 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "42",
        "unit": "kg",
        "reps": "12",
@@ -7420,11 +7422,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "42",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7432,11 +7434,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "42",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7452,11 +7454,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "28",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7464,7 +7466,7 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "28",
        "unit": "kg",
        "reps": "12",
