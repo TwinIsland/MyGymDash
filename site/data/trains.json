@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2027-01-02T08:10:42Z",
+ "generated_at": "2027-01-02T08:40:42Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -7883,7 +7883,7 @@
    "datestr": "2027-01-02",
    "title": "周六 全身",
    "start": 1798875236165,
-   "end": 1798877131891,
+   "end": 1798878016353,
    "movements": [
     {
      "index": 1,
@@ -8086,11 +8086,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8098,11 +8098,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8118,11 +8118,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8130,11 +8130,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "20",
        "unit": "kg",
        "reps": "10",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
