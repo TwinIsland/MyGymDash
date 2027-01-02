@@ -1,6 +1,6 @@
 {
  "schema": "mygymdash/1",
- "generated_at": "2027-01-02T07:40:33Z",
+ "generated_at": "2027-01-02T08:10:42Z",
  "trains": [
   {
    "localid": 8802843804080069,
@@ -7883,7 +7883,7 @@
    "datestr": "2027-01-02",
    "title": "周六 全身",
    "start": 1798875236165,
-   "end": 1798875528614,
+   "end": 1798877131891,
    "movements": [
     {
      "index": 1,
@@ -7922,7 +7922,7 @@
        "weight": "28",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7935,14 +7935,15 @@
      "name": "器械推胸",
      "type": "",
      "exetype": "",
+     "restTime": 60,
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "27.5",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7950,11 +7951,11 @@
       },
       {
        "index": 2,
-       "done": false,
-       "weight": "27.5",
+       "done": true,
+       "weight": "30",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7962,11 +7963,11 @@
       },
       {
        "index": 3,
-       "done": false,
-       "weight": "27.5",
+       "done": true,
+       "weight": "30",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7983,11 +7984,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "16",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -7995,11 +7996,11 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "16",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8007,11 +8008,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "16",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8028,11 +8029,11 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "37.5",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8040,7 +8041,7 @@
       },
       {
        "index": 2,
-       "done": false,
+       "done": true,
        "weight": "37.5",
        "unit": "kg",
        "reps": "12",
@@ -8052,11 +8053,11 @@
       },
       {
        "index": 3,
-       "done": false,
+       "done": true,
        "weight": "37.5",
        "unit": "kg",
        "reps": "12",
-       "time": 0,
+       "time": 60,
        "timeLabel": "",
        "selfWeight": false,
        "setType": "",
@@ -8073,7 +8074,7 @@
      "sets": [
       {
        "index": 1,
-       "done": false,
+       "done": true,
        "weight": "10",
        "unit": "kg",
        "reps": "12",
